@@ -766,6 +766,14 @@ Connected camera that runs a human/animal detector on device, then transmits ima
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/instant-detect-htp-700.jpg" width="500">
 
+#### DeterCam
+
+> <https://innovfactory.com/products/detercam-core-wildlife>
+
+AI-enabled, connected camera for real-time deterrence (camera also has an audible alarm on it).  Not a lot of detail is available about the AI, but the docs say that "the DeterCam utilizes edge AI to accurately detect and classify 29 distinct animal species".
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/detercam.png" width="500">
+
 #### Insect Detect
 
 > <https://github.com/maxsitt/insect-detect>
@@ -773,6 +781,7 @@ Connected camera that runs a human/animal detector on device, then transmits ima
 AI-enabled, RPi-based camera trap for insect monitoring.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/insect-detect.png" width="500">
+
 
 ### Smart camera traps that might not be available...
 
