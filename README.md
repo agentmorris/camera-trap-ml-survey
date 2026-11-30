@@ -327,7 +327,7 @@ Client-side tool for semi-automated labeling of camera trap images.
 
 #### Declas
 
-> <https://github.com/stangandaho/declas>
+> <https://stangandaho.github.io/declas>
 
 Cross-platform client-side tool for running MD and species classifiers.
 
