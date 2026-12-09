@@ -672,8 +672,8 @@ When possible, the first link for each line item should get you pretty close to 
 * [Camera Trap Vehicle Classifier](https://github.com/agentmorris/camera-trap-vehicle-classifier) (classifies MegaDetector vehicle crops into car/bike/motorbike/quad) (2025)
 * [Camera Trap Horse Classifier](https://github.com/agentmorris/camera-trap-horse-classifier) (classifies crops that SpeciesNet says are horses into packhorse/saddlehorse/free-ranging horse) (2025)
 * [DeepForestVision](https://github.com/MNHN-OFVI/DeepForestVision) (classifier for African tropical forests) (2025)
+* [PyrVision](https://github.com/ArnauCampanera/PyrVision) (YOLOv9e detector for 18 European mammals) (2025)
 * [MegaDetector](https://github.com/agentmorris/MegaDetector) (human/animal/vehicle detector) (MDv1000 released in 2025)
-
 <!--
   * [MegaDetectorLite](https://github.com/timmh/MegaDetectorLite/releases/tag/v0.2) (ONNX and TensorRT exports of MegaDetector v5) (2022)
   * [Animl's TF export of MDv5b](https://sandiegozoo.app.box.com/s/9f3xuqldvg9ysaix9c9ug8tdcrmc2eqx/folder/196934774550) (2022)
@@ -4979,7 +4979,17 @@ Look at the relationship between behavior and predation fear in primates, primar
 
 * Creany N.  Bringing Computer Vision into Focus for Visitor Use Monitoring in Protected Areas. 13th International Conference on Monitoring and Management of Visitors in Recreational and Protected Areas (MMV).  2026.
 
+* Speiser J, Choki K, Lonsinger RC, Cheek C, Cheeseman A. Camera traps using time-lapse triggers improve detections of a semi-aquatic mammal. Wildlife Research. 2026 Oct 19:WR26005.
+
 ##### Technical methods papers
+
+* Raes N, de Bruijn F, Ezzaki-Chokri K. Mainstreaming High-Throughput Biodiversity Monitoring Using AI in the BMD Project. Biodiversity Information Science and Standards. 2026 Dec 1;10:e225534.
+
+* Lee QY. Workflow for processing video clips from camera deployed in forest.  Undergraduate project report, Nanyang Technological University.
+
+* Carro F. Animal species identified from camera trap pictures located in Doñana applyng automatic procedures (ARISE speciesnet) of BMD project. Global Biodiversity Information Facility Data Set. 2026:20318.
+
+* Fergus P. From Hosted Service to Field-Owned Infrastructure: Open, Self-Hosted Real-Time Camera-Trap Alerting with Regional Open-Weight Models. arXiv preprint arXiv:2611.18751. 2026 Nov 11.
 
 * Wittekind M, Dierkes PW, Schneider S. Deep Learning‐Based Monitoring of European Hamster Activity. Ecology and Evolution. 2026 Sep;16(9):e74267.
 
