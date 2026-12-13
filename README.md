@@ -654,7 +654,9 @@ When possible, the first link for each line item should get you pretty close to 
 * [Addax Data Science Sub-Sarahan Drylands Classifier](https://huggingface.co/Addax-Data-Science/sub_saharan_drylands_v1.pt/tree/main) (EfficientNet-V2M trained on 2.8M MD crops from LILA images, covering 328 categories) (2025)
 * [Congo Basin Species Classifier](https://huggingface.co/Addax-Data-Science/CONGO-CMR-v1) (fine-tuned SpeciesNet for 12 categories in Cameroon) (2026)
 * [Addax Data Science Japan Gifu](https://huggingface.co/Addax-Data-Science/Japan_Gifu_v0.2) (ResNet-50 trained on 13 taxa from  Kuraiyama Experimental Forest in Japan) (2025)
-* [DeepFaune 1.5](http://pbil.univ-lyon1.fr/software/download/deepfaune/v1.5/) (custom detector and classifier for European wildlife) ([code](https://plmlab.math.cnrs.fr/deepfaune/software/-/tree/master)) (2026)
+* [DeepFaune](http://pbil.univ-lyon1.fr/software/download/deepfaune/v1.5/) (Detector (YOLOv8s) and classifier (DINOv3) for European wildlife) ([code](https://plmlab.math.cnrs.fr/deepfaune/software/-/tree/master)) (2026)
+* [DeepFaune UK](https://zenodo.org/records/25156911) (classifier (DINOv3) for UK wildlife) ([code](https://github.com/traptracker-ai/traptracker-offline-processor))
+* [DeepFaune New England](https://code.usgs.gov/vtcfwru/deepfaune-new-england) (species classifier for New England wildlife) (2025)
 * [San Diego Zoo Western USA v1](https://huggingface.co/Addax-Data-Science/WUSA-SDZWA-v1) (EfficientNet v2M for 50 classes from the Western US) (2026)
 * [Irvine Ranch Conservancy Classifier](https://huggingface.co/Addax-Data-Science/SOCAL-IRC-v3-6) (EfficientNet v2S trained in MEWC for 18 classes in Southern California) ([code](https://github.com/Monitoring-Research-IRC/irc-species-classification-model))
 * [Small Animal Classifier](https://github.com/agentmorris/small-animal-classifier) (EVA-02 trained on 28 categories from downward-facing small animal cameras)
@@ -667,7 +669,6 @@ When possible, the first link for each line item should get you pretty close to 
 * [WildObs National](https://huggingface.co/WildObs/WildObs_National/tree/main) (fine-tuned SpeciesNet (according to [this notebook](https://huggingface.co/WildObs/WildObs_National/blob/main/evaluate_National_hf.ipynb)) for 46 Australian taxa) (2026)
 * [TeraiNet](https://huggingface.co/alexvmt/TeraiNet) (EfficientNetV2M trained on MD crops for 10 classes relevant to the Terai region of Nepal) ([code](https://github.com/alexvmt/TeraiNet)) (2025)
 * [U Tasmania model for Tasmanian vertebrates](https://huggingface.co/Addax-Data-Science/Tasmanian_vertebrates) (EfficientNetV2S trained on MD crops for 96 classes) (2025)
-* [DeepFaune-New-England](https://code.usgs.gov/vtcfwru/deepfaune-new-england) (species classifier for New England wildlife, fine-tuned from the DeepFaune model, runs on crops) (2025)
 * [SpeciesNet](https://github.com/google/cameratrapai) (global species classifier for ~2k categories) (2025)
 * [Weka Research New Zealand Alita](https://huggingface.co/Addax-Data-Science/New_Zealand_Alita_v1/tree/main) (77 New Zealand taxa) ([source](https://github.com/Wologman/Alita)) ([report](https://filedn.eu/l1723vRFnsquJMoK85UThX0/Alita_Windows_App/alita_v3_report.pdf))
 * [Camera Trap Vehicle Classifier](https://github.com/agentmorris/camera-trap-vehicle-classifier) (classifies MegaDetector vehicle crops into car/bike/motorbike/quad) (2025)
@@ -675,10 +676,6 @@ When possible, the first link for each line item should get you pretty close to 
 * [DeepForestVision](https://github.com/MNHN-OFVI/DeepForestVision) (classifier for African tropical forests) (2025)
 * [PyrVision](https://github.com/ArnauCampanera/PyrVision) (YOLOv9e detector for 18 European mammals) (2025)
 * [MegaDetector](https://github.com/agentmorris/MegaDetector) (human/animal/vehicle detector) (MDv1000 released in 2025)
-<!--
-  * [MegaDetectorLite](https://github.com/timmh/MegaDetectorLite/releases/tag/v0.2) (ONNX and TensorRT exports of MegaDetector v5) (2022)
-  * [Animl's TF export of MDv5b](https://sandiegozoo.app.box.com/s/9f3xuqldvg9ysaix9c9ug8tdcrmc2eqx/folder/196934774550) (2022)
--->
 
 ### Last updated 2024
 
