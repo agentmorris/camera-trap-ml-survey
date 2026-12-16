@@ -1653,6 +1653,16 @@ Compare two independent methods for estimating the wild boar population in Swede
 The camera trap study deployed cameras for two months in 2025, in five study areas.  Each study area included a 30-camera grid plus cameras placed by hunters at areas known to have high boar density (around the same number of cameras per area as the grid).  Processed images with TRAPPER or [Viltbild](viltbild.se), depending on the data owner, using MegaDetector to remove blanks, and DeepFaune for species classification (all non-blank images were manually reviewed).
 
 
+<br/>**Bevan PA, Pantazis O, Pringle HA, Ferreira GB, Ingram DJ, Madsen EK, Thomas L, Thanet DR, Silwal T, Rayamajhi S, Brostow GJ. Deep learning‐based ecological analysis of camera trap images is impacted by training data quality and quantity. Remote Sensing in Ecology and Conservation. 2026 Jan 11.**
+
+Evaluate the impact of training dataset size on downstream ecological metrics derived from species classification models.  Look at 176 cameras from Kenya and 148 camera traps from Nepal.  Trained separate models for each of the two ecosystems, with O(50k) images for each ecosystem.  Looked at the automatic computation of activity patterns, occupancy, and species richness.  Varied architecture, synthetic label noise, and training set size.  Classify within manually-annotated boxes.  
+
+Find that:
+
+* Ecological metrics are pretty robust to architecture changes and label noise.
+* ML accuracy metrics correlate well with species richness accuracy, less so with occupancy accuracy.
+
+
 #### <i>Papers from 2025</i>
 
 <br/>**Mason RT, Rendall AR, Sinclair RD, Pestell AJ, Ritchie EG. What's on the menu? Examining native apex- and invasive meso-predator diets to understand impacts on ecosystems. Ecological Solutions and Evidence. 2025 Apr;6(2):e70032.**
@@ -2695,16 +2705,6 @@ Used MDv5a for blank removal, reviewed images in Timelapse.
 Evaluate native mammal populations with camera traps and live trapping on two islands with different densities of feral cats; find that the island with higher cat densities (Melville island) is experiencing a sharper decline in native mammal population than an island (Bathurst) with lower cat densities.
 
 Deployed camera traps on both islands, processed with MDv4 (to eliminate blanks) and Timelapse.
-
-
-<br/>**Pantazis O, Bevan P, Pringle H, Ferreira GB, Ingram DJ, Madsen E, Thomas L, Thanet DR, Silwal T, Rayamajhi S, Brostow G. Deep learning-based ecological analysis of camera trap images is impacted by training data quality and size. arXiv preprint arXiv:2408.14348. 2024 Aug 26.**
-
-Evaluate the impact of training dataset size on downstream ecological metrics derived from species classification models.  Look at 176 cameras from Kenya and 148 camera traps from Nepal.  Trained separate models for each of the two ecosystems, with O(50k) images for each ecosystem.  Looked at the automatic computation of activity patterns, occupancy, and species richness.  Varied architecture, synthetic label noise, and training set size.  Classify within MD boxes.  
-
-Find that:
-
-* Ecological metrics are pretty robust to architecture changes and label noise.
-* ML accuracy metrics correlate well with species richness accuracy, less so with occupancy accuracy.
 
 
 <br/>**Wang Y, Wang J, Shang Y. New Methods for Animal Detection in Camera Trap Image Sequences. In2024 IEEE Intelligent Mobile Computing (MobileCloud) 2024 Jul 15 (pp. 32-37). IEEE.**
@@ -4943,6 +4943,8 @@ Look at the relationship between behavior and predation fear in primates, primar
 
 ##### Ecology papers
 
+* Appel CL, Lesmeister DB, Chibwana A, Davis RJ, Kamoto S, Kerkering J, Ngosi M, Robertson D, Yackulic CB, Levi T. Spatial ecology and recovery patterns of a translocated mammal community in southern Africa. Biological Conservation. 2026 Dec 1;324:112154.
+
 * Beltrán Francés V. The role of anthropogenic factors on moor macaque (Macaca maura) occupancy and activity patterns in Sulawesi (Indonesia) (Doctoral dissertation, Universidad Veracruzana. Instituto de Neuroetología. Región Xalapa).
 
 * Burgstahler K, Shipley L, Stift A, Woodley S, Thornton D. Effects of wildfire on the distribution of mammals and birds in a working shrub‐steppe landscape. Ecosphere. 2026 Sep;17(9):e70759.
@@ -4980,6 +4982,14 @@ Look at the relationship between behavior and predation fear in primates, primar
 * Speiser J, Choki K, Lonsinger RC, Cheek C, Cheeseman A. Camera traps using time-lapse triggers improve detections of a semi-aquatic mammal. Wildlife Research. 2026 Oct 19:WR26005.
 
 ##### Technical methods papers
+
+* Chen H, Qiu F, Kulsum U, Zhang C, Bohnett E, Lyu H, Tian S, Lamichhane BR, Stow D, Lewison R, An L. Deep learning-based monitoring and spatiotemporal analysis of wildlife and human activities using camera trap imagery. European Journal of Wildlife Research. 2026 Oct;72(5):122.
+
+* Hu X, Lyu J, Liu J, Liu Y, Zuffi S, An L, Goetz S. SAM 3D Animal: Promptable Animal 3D Reconstruction from Images in the Wild. arXiv preprint arXiv:2605.07604. 2026 May 8.
+
+* Xu N, Dong Y, Zi J, Xia Y, Ma Z, Chen F. Automatic re-identification of terrestrial mammals using deep learning and camera trap images. Global Ecology and Conservation. 2026 Apr 22:e04223.
+
+* Nanduri N, Ogundare J, Anderson G. Intra-African Geographic Domain Shift in Wildlife Camera Trap Species Classification: A Comparative Study of Supervised and Zero-Shot Foundation Models. bioRxiv. 2026:2026-06.
 
 * Raes N, de Bruijn F, Ezzaki-Chokri K. Mainstreaming High-Throughput Biodiversity Monitoring Using AI in the BMD Project. Biodiversity Information Science and Standards. 2026 Dec 1;10:e225534.
 
