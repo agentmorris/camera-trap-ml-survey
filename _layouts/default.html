@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title | strip }}</title>
+<meta name="description" content="A running survey of software, models, datasets and papers on machine learning for camera traps.">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/survey.css' | relative_url }}">
+</head>
+<body>
+{% assign repo = site.github.repository_url | default: 'https://github.com/agentmorris/camera-trap-ml-survey' %}
+<div class="bar">
+  <div class="logo" aria-hidden="true"><i></i><i></i></div>
+  <p class="who">Camera trap ML survey</p>
+  <button class="mode" type="button" aria-label="Switch to dark theme"><svg class="moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M15.5 12.2A6.2 6.2 0 0 1 7.8 4.5a6.2 6.2 0 1 0 7.7 7.7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><svg class="sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5v1.8M10 15.7v1.8M2.5 10h1.8M15.7 10h1.8M4.7 4.7l1.3 1.3M14 14l1.3 1.3M4.7 15.3 6 14M14 6l1.3-1.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+  <nav class="scroll" id="bar" aria-label="Sections"></nav>
+</div>
+<div class="wrap">
+  <aside class="side">
+    <div class="logo" aria-hidden="true"><i></i><i></i></div>
+    <p class="who">Camera trap ML survey</p>
+    <nav id="nav" aria-label="Sections"></nav>
+    <button class="find" id="find" type="button" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13.2 13.2 3.3 3.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Search <kbd id="kbd">Ctrl K</kbd></button>
+    <button class="mode" type="button" aria-label="Switch to dark theme"><svg class="moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M15.5 12.2A6.2 6.2 0 0 1 7.8 4.5a6.2 6.2 0 1 0 7.7 7.7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><svg class="sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5v1.8M10 15.7v1.8M2.5 10h1.8M15.7 10h1.8M4.7 4.7l1.3 1.3M14 14l1.3 1.3M4.7 15.3 6 14M14 6l1.3-1.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span class="lbl"></span></button>
+  </aside>
+  <main>
+    <section class="intro" id="top">
+      <p class="label">A running survey · agentmorris / camera-trap-ml-survey</p>
+      <h1>{{ page.title | default: site.title }}</h1>
+      <nav class="drawers" aria-label="Main sections">
+        <a class="c1" href="#camera-trap-systems-using-ml"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="15" y="21" width="34" height="22" rx="2" class="f"/><rect x="12" y="18" width="34" height="22" rx="2"/><path d="M22 48h18M31 40v8"/></svg><b>Systems</b><em data-count="camera-trap-systems-using-ml"></em></a>
+        <a class="c2" href="#oss-repos-about-ml-for-camera-traps"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="40" cy="38" r="10" class="f"/><path d="m24 22-10 10 10 10M40 22l10 10-10 10M35 18l-7 28"/></svg><b>Repos</b><em data-count="oss-repos-about-ml-for-camera-traps"></em></a>
+        <a class="c3" href="#publicly-available-ml-models-for-camera-traps"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="m32 22 18 9-18 9-18-9Z" class="f"/><path d="m32 14 18 9-18 9-18-9Z M14 32l18 9 18-9M14 41l18 9 18-9"/></svg><b>Models</b><em data-count="publicly-available-ml-models-for-camera-traps"></em></a>
+        <a class="c4" href="#smart-camera-traps"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="23" y="20" width="22" height="30" rx="3" class="f"/><rect x="20" y="16" width="22" height="30" rx="3"/><circle cx="31" cy="33" r="6"/><circle cx="37" cy="22" r="1.6" fill="currentColor"/><path d="M42 26h8M42 36h8"/></svg><b>Cameras</b><em data-count="smart-camera-traps"></em></a>
+        <a class="c5" href="#camera-trap-ml-papers"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M23 17h16l8 8v26H23Z" class="f"/><path d="M19 13h16l8 8v26H19Z M35 13v8h8M25 28h12M25 34h12M25 40h8"/></svg><b>Papers</b><em data-count="camera-trap-ml-papers"></em></a>
+        <a class="c6" href="#data-sources-for-camera-trap-ml"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="35" cy="22" rx="13" ry="5" class="f"/><ellipse cx="32" cy="18" rx="13" ry="5"/><path d="M19 18v26c0 2.8 5.8 5 13 5s13-2.2 13-5V18M19 31c0 2.8 5.8 5 13 5s13-2.2 13-5"/></svg><b>Data</b><em data-count="data-sources-for-camera-trap-ml"></em></a>
+      </nav>
+    </section>
+    <div class="bio" id="bio"></div>
+
+    <div id="sections"></div>
+
+    <section class="sec" id="contribute">
+      <p class="label">Contribute</p>
+      <h2>Know a system, model or paper that's missing? The survey takes pull requests.</h2>
+      <div class="links3">
+        <div><p class="label">Repository</p><a href="{{ repo }}">camera-trap-ml-survey</a></div>
+        <div><p class="label">Source</p><a href="{{ repo }}/blob/master/README.md">README.md</a></div>
+        <div><p class="label">Changes</p><a href="{{ repo }}/pulls">Pull requests</a></div>
+      </div>
+    </section>
+    <footer>
+      <div class="cols">
+        <div><p class="label">About</p><p>A running survey of software, models, datasets and papers on machine learning for camera traps, maintained by Dan Morris.</p></div>
+        <div><p class="label">Sections</p><a href="#camera-trap-systems-using-ml">Systems</a><a href="#publicly-available-ml-models-for-camera-traps">Models</a><a href="#camera-trap-ml-papers">Papers</a><a href="#data-sources-for-camera-trap-ml">Data</a></div>
+        <div><p class="label">Source</p><a href="{{ repo }}">Repository</a><a href="{{ repo }}/blob/master/README.md">README.md</a><a href="#top">Back to top</a></div>
+      </div>
+      <p class="note">Built from README.md · updated {{ site.time | date: '%-d %B %Y' }}</p>
+      <p class="word" aria-hidden="true">Camera traps</p>
+    </footer>
+  </main>
+</div>
+
+<button class="fab" id="fab" type="button" aria-label="Search the survey" aria-haspopup="dialog"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13.2 13.2 3.3 3.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+
+<dialog class="pal" id="pal" aria-label="Search the survey">
+  <div class="pin"><input id="q" type="search" placeholder="Search systems, models, datasets, papers…" autocomplete="off" spellcheck="false" aria-label="Search the survey" aria-controls="res"><kbd>Esc</kbd></div>
+  <ul class="res" id="res" role="listbox" aria-label="Results"></ul>
+  <p class="pf" id="pf"></p>
+</dialog>
+<dialog class="lb" id="lb" aria-label="Screenshot"><img id="lbimg" alt=""></dialog>
+
+<div id="src">
+{{ content | replace: '<img src="media/', '<img loading="lazy" decoding="async" src="media/' }}
+</div>
+
+<script src="{{ '/assets/js/survey.js' | relative_url }}"></script>
+</body>
+</html>
