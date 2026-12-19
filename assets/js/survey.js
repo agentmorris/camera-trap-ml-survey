@@ -1,6 +1,28 @@
 // Arranges the README (rendered into #src) into the survey layout: sections with
 // colour labels, tool cards, the camera strip, paper lists, the contents list,
 // sidebar navigation that follows the reader, search, and the theme switch.
+//
+// Editing the survey: change README.md only. The page is rebuilt from it on every
+// load, so nothing in this file needs to change when entries are added, edited,
+// moved or removed. How README.md maps onto the page:
+//
+//   ## Heading                    a section; it appears in the sidebar by itself
+//   ### Heading                   a subsection; words in it such as "active",
+//                                 "less active" or "not to exist" set the status
+//                                 shown on the cards beneath it
+//   #### Name                     a card holding everything up to the next
+//                                 heading: the "> <url>" line, the first image as
+//                                 its cover, any further images as thumbnails,
+//                                 and the text
+//   #### <i>Papers from YEAR</i>  a year of papers, listed under Papers in the sidebar
+//   <br/>**Citation**             a paper; a line of shields.io badges after it
+//                                 becomes its tags
+//   * item                        a row in a list
+//
+// Counts on the tiles and section labels are worked out on every load. A section
+// that is renamed or removed simply drops out of the tiles and footer links.
+// Optional: `short` (below) gives a section a short sidebar name and `colours`
+// a colour; any section not listed uses its full heading and no colour.
 {
 const $ = id => document.getElementById(id);
 const clean = s => s.replace(/\s+/g, ' ').trim();
@@ -191,6 +213,13 @@ if (toc) {
 }
 src.remove();
 
+// Fixed links to sections (the six tiles, the footer) hide themselves if the README
+// no longer has that section, for example after a heading is renamed
+document.querySelectorAll('.drawers a, .cols a[href^="#"]').forEach(a => {
+  const id = decodeURIComponent(a.hash.slice(1));
+  if (id && id !== 'top' && !document.getElementById(id)) a.hidden = true;
+});
+
 // Sidebar, the phone row, and the papers' years
 const nav = $('nav'), bar = $('bar');
 const ul = el('ul');
@@ -320,20 +349,21 @@ addEventListener('keydown', e => {
   else if (e.key === '/' && !pal.open && !/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName)) { e.preventDefault(); open(); }
 });
 
-// Light and dark theme: a stored choice wins; otherwise follow the system
+// Light and dark theme: a stored choice wins; otherwise follow the system.
+// The sidebar has a Light / Dark pair; the phone bar has one button that flips between them.
 const root = document.documentElement;
 const sys = matchMedia('(prefers-color-scheme: dark)');
 const stored = () => { try { return localStorage.getItem('theme'); } catch { return null; } };
-const modes = [...document.querySelectorAll('.mode')];
+const pairs = [...document.querySelectorAll('.modes button')];
+const flip = [...document.querySelectorAll('.mode')];
 const apply = theme => {
   root.dataset.theme = theme;
-  modes.forEach(b => b.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'));
+  pairs.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === theme)));
+  flip.forEach(b => b.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'));
 };
+const choose = theme => { apply(theme); try { localStorage.setItem('theme', theme); } catch {} };
 apply(root.dataset.theme || (sys.matches ? 'dark' : 'light'));
-modes.forEach(b => b.addEventListener('click', () => {
-  const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  apply(next);
-  try { localStorage.setItem('theme', next); } catch {}
-}));
+pairs.forEach(b => b.addEventListener('click', () => choose(b.dataset.set)));
+flip.forEach(b => b.addEventListener('click', () => choose(root.dataset.theme === 'dark' ? 'light' : 'dark')));
 sys.addEventListener('change', e => { if (!stored()) apply(e.matches ? 'dark' : 'light'); });
 }

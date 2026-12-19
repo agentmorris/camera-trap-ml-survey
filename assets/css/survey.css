@@ -1,5 +1,7 @@
 /* Site design for the camera trap ML survey. Every word on the page comes from README.md;
-   survey.js arranges it into sections, cards and lists. */
+   survey.js arranges it into sections, cards and lists. To change the survey, edit
+   README.md only: see the notes at the top of survey.js. */
+[hidden]{display:none!important}
 :root{
   color-scheme:light dark;
   --bg:light-dark(#f8f8f8,#121212);
@@ -33,7 +35,7 @@ kbd{font:500 11px/1 var(--mono);padding:3px 5px;border:1px solid var(--line);bor
 .logo{display:flex;gap:3px;margin-bottom:22px}
 .logo i{width:5px;height:16px;border-radius:1.5px;background:var(--ink)}
 .logo i+i{width:9px}
-.who{margin:0 0 34px;font:400 15px var(--sans);color:var(--ink)}
+.who{margin:0 0 16px;font:400 15px var(--sans);color:var(--ink)}
 .side ul{list-style:none;margin:0;padding:0}
 .side li a{display:flex;align-items:center;gap:10px;padding:4px 0;font-size:15px;color:var(--soft);text-decoration:none}
 .side li a::before{content:"";flex:none;width:7px;height:7px;border-radius:1.5px;background:var(--c,currentColor);opacity:.8;transition:opacity .2s,transform .2s}
@@ -212,15 +214,18 @@ dialog::backdrop{background:rgba(10,10,10,.45)}
 .toc-list .s a{color:var(--soft);text-decoration:none}
 .toc-list .s a:hover{color:var(--ink);text-decoration:underline}
 
-/* theme switch */
-.mode{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:15px;color:var(--soft)}
+/* theme switch: Light / Dark in the sidebar, one round button in the phone bar */
+.modes{display:inline-flex;gap:2px;margin:0 0 28px;padding:3px;border:1px solid var(--line);border-radius:999px}
+.modes button{display:flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;font-size:13.5px;color:var(--soft)}
+.modes button:hover{color:var(--ink)}
+.modes button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.modes svg{width:14px;height:14px}
+.mode{display:flex;align-items:center;justify-content:center;color:var(--soft)}
 .mode:hover{color:var(--ink)}
 .mode svg{width:15px;height:15px}
-.bar .mode{position:absolute;top:22px;right:18px;margin:0;width:44px;height:44px;justify-content:center;border:1px solid var(--line);border-radius:50%}
+.bar .mode{position:absolute;top:22px;right:18px;margin:0;width:44px;height:44px;border:1px solid var(--line);border-radius:50%}
 .bar{position:relative}
 :root[data-theme=dark] .moon,:root:not([data-theme=dark]) .sun{display:none}
-.mode .lbl::after{content:"Dark theme"}
-:root[data-theme=dark] .mode .lbl::after{content:"Light theme"}
 
 /* until survey.js has arranged the page, keep the raw README out of sight */
 .js #src{display:none}
