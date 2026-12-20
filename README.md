@@ -304,6 +304,16 @@ They also maintain a [Python package](https://github.com/drivendataorg/zamba) th
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zamba-thumb.png" width="400">
 
+
+#### Zeemaage
+
+> <https://zeemage.com/>
+
+Cloud service for connected camera traps and security cameras.  Supports animal/human/vehicle/blank categorization, and species classification.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zeemage-gallery-cameras-detected-objects-en.jpg" width="400">
+
+
 #### Zooniverse
 
 > <https://www.zooniverse.org>
