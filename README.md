@@ -53,7 +53,7 @@ I've broken this category out into "systems that look like they're being activel
 
 > <https://addaxdatascience.com/early-warning-systems/>
 
-Cloud-based platform that receives images from connected cameras, runs AI models, and sends notifications based on specific conditions (e.g. specific species).
+Open-source cloud-based platform that receives images from connected cameras, runs AI models, and sends notifications based on specific conditions (e.g. specific species).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/addaxai-connect.jpg" width="500">
 
@@ -79,7 +79,7 @@ Online platform for processing camera trap images.  Uses MD for cropping and bla
 
 > <https://animl.camera/>
 
-OSS platform developed by TNC for managing data from biosecurity cameras, with real-time detection and classifications.  Code is [here](https://github.com/tnc-ca-geo/animl-frontend).
+Open-source platform developed by TNC for managing data from biosecurity cameras, with real-time detection and classifications.  Code is [here](https://github.com/tnc-ca-geo/animl-frontend).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/animl.jpg" width="500">
 
@@ -87,7 +87,7 @@ OSS platform developed by TNC for managing data from biosecurity cameras, with r
 
 > <https://github.com/earthtoolsmaker/biowatch>
 
-OSS, cross-platform client-side tool for running AI models, spatial visualizations, and image review.
+Open-source, cross-platform client-side tool for running AI models, spatial visualizations, and image review.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/biowatch.jpg" width="500">
 
@@ -95,7 +95,7 @@ OSS, cross-platform client-side tool for running AI models, spatial visualizatio
 
 > <https://boquila.org/hub>
 
-Client-side tool that runs a variety of models (MD, SpeciesNet, custom animal detectors).  Code is [here](https://github.com/boquila/boquilahub).
+Open-source client-side tool that runs a variety of models (MD, SpeciesNet, custom animal detectors).  Code is [here](https://github.com/boquila/boquilahub).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/boquila-hub.jpg" width="400">
 
@@ -104,7 +104,7 @@ Client-side tool that runs a variety of models (MD, SpeciesNet, custom animal de
 * [Home](https://camtrap.net/detector)
 * [Source](https://github.com/bencevans/camtrap-detector)
 
-Client-side tool for running MegaDetector, including various postprocessing steps.
+Open-source client-side tool for running MegaDetector, including various postprocessing steps.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/camtrap-detector.png" width="500">
 
@@ -112,7 +112,7 @@ Client-side tool for running MegaDetector, including various postprocessing step
 
 > <https://www.deepfaune.cnrs.fr/en/>
 
-[Open-source](https://plmlab.math.cnrs.fr/deepfaune/software) thick-client tool with a custom multiclass detector (based on YOLOv8s) for European animals, operating in tandem with MDv1000-sorrel and/or MDv1000-redwood.
+[Open-source](https://plmlab.math.cnrs.fr/deepfaune/software) client-side tool with a custom multiclass detector (based on YOLOv8s) for European animals, operating in tandem with MDv1000-sorrel and/or MDv1000-redwood.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/deepfaune-screenshot.png" width="500">
 
@@ -151,7 +151,7 @@ Connected camera network with cloud-based AI capabilities (for detecting and cla
 
 > <https://www.habidata.in>
 
-Thick-client tool that supports running AI models, image review, and some spatiotemporal analysis.  Supports MegaDetector, SpeciesNet, and the AddaxAI Central India species classifier.
+Client-side tool that supports running AI models, image review, and some spatiotemporal analysis.  Supports MegaDetector, SpeciesNet, and the AddaxAI Central India species classifier.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/habidata.png" width="500">
 
@@ -167,7 +167,7 @@ This is not a "platform" or "system" in the same sense as other items on this li
 
 #### OCAPI
 
-> <https://www.terroiko.fr/ocapi/>
+> <https://www.terroiko.fr/ocapi>
 
 Web-based platform for camera trap data management, uses MegaDetector and a custom classifier for European taxa (class list [here](https://ocapi-doc.terroiko.fr/#categories)).
 
@@ -182,13 +182,21 @@ Reconyx mostly makes cameras, but their mobile app includes what appears to be c
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/reconyx-ai.png" width="500">
 
+#### ScoutMind
+
+> <https://scoutmindapp.com>
+
+Client-side Windows tool for monitoring offline or online cameras; uses MD for blank/animal/person/vehicle categorization, and SpeciesNet for species suggestions.  Includes re-ID functionality.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/scoutmind.webp" width="500">
+
 #### Timelapse
 
 > <https://timelapse.ucalgary.ca/>
 
 > <https://github.com/saulgreenberg/Timelapse>
 
-Thick-client, .net-based tool for reviewing camera trap images.  Incorporates ML in the sense that it has integrated the output from <a href="https://github.com/agentmorris/MegaDetector">MegaDetector</a> and associated species classifiers.
+Open-source client-side Windows tool for reviewing camera trap images.  Incorporates ML in the sense that it has integrated the output from <a href="https://github.com/agentmorris/MegaDetector">MegaDetector</a> and associated species classifiers.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image14.jpg" width="500">
 
@@ -196,7 +204,7 @@ Thick-client, .net-based tool for reviewing camera trap images.  Incorporates ML
 
 > <https://gitlab.com/oscf/trapper-project>
 
-Open-source system, interaction is via a browser, data is stored in Postgres. Can be hosted either locally or on a Linux VM.  Offers several AI models, including MD (see the [Trapper AI](https://gitlab.com/trapper-project/trapper-ai) module).
+Open-source, browser-based platform for camera trap data management.  Not a single-instance cloud service; can be hosted locally or on a self-hosted VM.  Offers several AI models, including MD (see the [Trapper AI](https://gitlab.com/trapper-project/trapper-ai) module).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image19.png" width="500">
 
@@ -204,7 +212,7 @@ Open-source system, interaction is via a browser, data is stored in Postgres. Ca
 
 > <https://wildeyeconservation.org/traptagger>
 
-A free, [open-source](https://github.com/WildEyeConservation/TrapTagger) online platform for camera trap data management that includes AI (for blank elimination and species classification), integration with HotSpotter for individual identification, and spatiotemporal analysis.
+[Open-source](https://github.com/WildEyeConservation/TrapTagger) online platform for camera trap data management that includes AI (for blank elimination and species classification), integration with HotSpotter for individual identification, and spatiotemporal analysis.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/TT-screenshot-15.png" width="500">
 
@@ -222,7 +230,7 @@ Formerly know as "Conservation AI".  IIUC the broader program/organization is st
 
 > <https://wildlifeinsights.org>
 
-Wildlife Insights (WI) is a platform for camera trap image management that includes AI-accelerated annotation, as well as data management and spatial analysis tools.  WI is a collaboration among several NGOs, HQ'd at [WildMon](https://wildmon.ai/), with an AI component developed at Google.
+Platform for camera trap image management that includes AI-accelerated annotation, as well as data management and spatial analysis tools.  WI is a collaboration among several NGOs, HQ'd at [WildMon](https://wildmon.ai/), with an AI component developed at Google.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wi_screen_shot_2020-12-15_at_3.46.14_pm.png" width="500">
 
@@ -282,7 +290,7 @@ Cloud-based platform, though I think the Stickybeak piece is a set of best pract
 
 > <https://www.wildtrax.ca>
 
-An online platform for camera trap data management that includes automated blank/non-blank elimination (using MegaDetector), species classification (as of the time I'm writing this, two models are available: (a) MegaClassifier, and (b) a platform-specific cattle/non-cattle model).  Also manages acoustic data, with some AI functionality for acoustic data as well.
+Online platform for camera trap data management that includes automated blank/non-blank elimination (using MegaDetector), species classification (as of the time I'm writing this, two models are available: (a) MegaClassifier, and (b) a platform-specific cattle/non-cattle model).  Also manages acoustic data, with some AI functionality for acoustic data as well.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildtrax-thumb.png"  width="500">
 
@@ -304,7 +312,6 @@ They also maintain a [Python package](https://github.com/drivendataorg/zamba) th
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zamba-thumb.png" width="400">
 
-
 #### Zeemaage
 
 > <https://zeemage.com/>
@@ -312,7 +319,6 @@ They also maintain a [Python package](https://github.com/drivendataorg/zamba) th
 Cloud service for connected camera traps and security cameras.  Supports animal/human/vehicle/blank categorization, and species classification.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zeemage-gallery-cameras-detected-objects-en.jpg" width="400">
-
 
 #### Zooniverse
 
@@ -339,7 +345,7 @@ Client-side tool for semi-automated labeling of camera trap images.
 
 > <https://stangandaho.github.io/declas>
 
-Cross-platform client-side tool for running MD and species classifiers.
+[Open-source](https://github.com/stangandaho/declas), cross-platform client-side tool for running MD and species classifiers.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/declas.jpg" width="500">
 
@@ -356,7 +362,7 @@ Cloud-based platform that leverages MDv5.
 * [Code](https://github.com/naturalsolutions/ecoSecrets)
 * [Docs](https://natural-solutions.gitlab.io/geonature/annotation/)
 
-Web app for processing camera trap images.  Docs refer to the image processing approach presented in [Zhang et al.](https://ieeexplore.ieee.org/abstract/document/7523423); MegaDetector is also mentioned in the code.
+Open-source Web app for processing camera trap images.  Docs refer to the image processing approach presented in [Zhang et al.](https://ieeexplore.ieee.org/abstract/document/7523423); MegaDetector is also mentioned in the code.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ecosecrets-docs.png" width="500">
 
