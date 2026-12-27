@@ -47,7 +47,7 @@ I've broken this category out into "systems that look like they're being activel
 
 [Open-source](https://github.com/PetervanLunteren/AddaxAI) client-side tool for running MegaDetector and a number of species classifiers, including various postprocessing steps.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/addaxai.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/addaxai_1000.png" width="500">
 
 #### AddaxAI-connect
 
@@ -55,7 +55,7 @@ I've broken this category out into "systems that look like they're being activel
 
 Open-source cloud-based platform that receives images from connected cameras, runs AI models, and sends notifications based on specific conditions (e.g. specific species).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/addaxai-connect.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/addaxai-connect_1000.jpg" width="500">
 
 #### Agouti
 
@@ -65,7 +65,7 @@ Web-based tool for camera trap data management, annotation, and spatial analysis
 
 The [documentation](https://docs.agouti.eu/using/deployments.html#automatic-annotation) lists the available AI models, including MD, DeepFaune, SpeciesNet, an Agouti-specific model with the same classes as MD, and Agouti-specific classifiers for Western Europe, Europe, French Guiana, India, Nepal, Panama, Eastern Africa, Southern Africa, New Zealand, and Belgium.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image12.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image12_1000.png" width="500">
 
 #### Animal Detect
 
@@ -73,7 +73,7 @@ The [documentation](https://docs.agouti.eu/using/deployments.html#automatic-anno
 
 Online platform for processing camera trap images.  Uses MD for cropping and blank elimination, incorporates species classification, and allows similarity-based grouping in an embedding space.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/animaldetect_20250430.jpg" width="600">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/animaldetect_20250430_1200.jpg" width="600">
 
 #### Animl
 
@@ -81,7 +81,7 @@ Online platform for processing camera trap images.  Uses MD for cropping and bla
 
 Open-source platform developed by TNC for managing data from biosecurity cameras, with real-time detection and classifications.  Code is [here](https://github.com/tnc-ca-geo/animl-frontend).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/animl.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/animl_1000.jpg" width="500">
 
 #### Biowatch
 
@@ -89,7 +89,7 @@ Open-source platform developed by TNC for managing data from biosecurity cameras
 
 Open-source, cross-platform client-side tool for running AI models, spatial visualizations, and image review.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/biowatch.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/biowatch_1000.jpg" width="500">
 
 #### BoquilaHUB
 
@@ -97,7 +97,7 @@ Open-source, cross-platform client-side tool for running AI models, spatial visu
 
 Open-source client-side tool that runs a variety of models (MD, SpeciesNet, custom animal detectors).  Code is [here](https://github.com/boquila/boquilahub).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/boquila-hub.jpg" width="400">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/boquila-hub_800.jpg" width="400">
 
 #### CamTrap Detector
 
@@ -106,7 +106,7 @@ Open-source client-side tool that runs a variety of models (MD, SpeciesNet, cust
 
 Open-source client-side tool for running MegaDetector, including various postprocessing steps.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/camtrap-detector.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/camtrap-detector_1000.png" width="500">
 
 #### DeepFaune
 
@@ -114,7 +114,7 @@ Open-source client-side tool for running MegaDetector, including various postpro
 
 [Open-source](https://plmlab.math.cnrs.fr/deepfaune/software) client-side tool with a custom multiclass detector (based on YOLOv8s) for European animals, operating in tandem with MDv1000-sorrel and/or MDv1000-redwood.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/deepfaune-screenshot.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/deepfaune-screenshot_1000.jpg" width="500">
 
 #### DeepMeerkat
 
@@ -122,7 +122,7 @@ Open-source client-side tool for running MegaDetector, including various postpro
 
 [Open-source](https://github.com/bw4sz/DeepMeerkat) client-side tool for processing ecological videos (not necessarily from camera traps).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/deepmeerkat-main-ui.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/deepmeerkat-main-ui_1000.jpg" width="500">
 
 #### Ecotools
 
@@ -130,7 +130,7 @@ Open-source client-side tool for running MegaDetector, including various postpro
 
 Web-based platform for running AI on data from multiple modalities, including MegaDetector and SpeciesNet (and also non-camera-trap models, e.g., BirdNET).  Targeted toward users in New Zealand (e.g., applies the NZ geofence for SpeciesNet results).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ecotools.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ecotools_1000.jpg" width="500">
 
 #### eVorta
 
@@ -153,7 +153,7 @@ Connected camera network with cloud-based AI capabilities (for detecting and cla
 
 Client-side tool that supports running AI models, image review, and some spatiotemporal analysis.  Supports MegaDetector, SpeciesNet, and the AddaxAI Central India species classifier.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/habidata.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/habidata_1000.jpg" width="500">
 
 #### MegaDetector
 
@@ -171,7 +171,7 @@ This is not a "platform" or "system" in the same sense as other items on this li
 
 Web-based platform for camera trap data management, uses MegaDetector and a custom classifier for European taxa (class list [here](https://ocapi-doc.terroiko.fr/#categories)).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ocapi-screenshot.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ocapi-screenshot_1000.jpg" width="500">
 
 #### Reconyx connect
 
@@ -180,7 +180,7 @@ Web-based platform for camera trap data management, uses MegaDetector and a cust
 
 Reconyx mostly makes cameras, but their mobile app includes what appears to be cloud-based AI for classifying deer/buck/doe/turkey/human/vehicle in images from connected cameras ([video](https://www.youtube.com/watch?v=pRB15wrd2DE&t=5s&ab_channel=ReconyxCameras)).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/reconyx-ai.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/reconyx-ai_898.jpg" width="500">
 
 #### ScoutMind
 
@@ -188,7 +188,7 @@ Reconyx mostly makes cameras, but their mobile app includes what appears to be c
 
 Client-side Windows tool for monitoring offline or online cameras; uses MD for blank/animal/person/vehicle categorization, and SpeciesNet for species suggestions.  Includes re-ID functionality.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/scoutmind.webp" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/scoutmind_1000.jpg" width="500">
 
 #### Timelapse
 
@@ -198,7 +198,7 @@ Client-side Windows tool for monitoring offline or online cameras; uses MD for b
 
 Open-source client-side Windows tool for reviewing camera trap images.  Incorporates ML in the sense that it has integrated the output from <a href="https://github.com/agentmorris/MegaDetector">MegaDetector</a> and associated species classifiers.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image14.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image14_966.jpg" width="500">
 
 #### Trapper
 
@@ -206,7 +206,7 @@ Open-source client-side Windows tool for reviewing camera trap images.  Incorpor
 
 Open-source, browser-based platform for camera trap data management.  Not a single-instance cloud service; can be hosted locally or on a self-hosted VM.  Offers several AI models, including MD (see the [Trapper AI](https://gitlab.com/trapper-project/trapper-ai) module).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image19.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image19_1000.jpg" width="500">
 
 #### TrapTagger
 
@@ -224,7 +224,7 @@ Open-source, browser-based platform for camera trap data management.  Not a sing
 
 Formerly know as "Conservation AI".  IIUC the broader program/organization is still called "Conservation AI", but the camera trap platform was renamed to "TrapTracker" in 2026.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/conservation-ai-bobcat.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/conservation-ai-bobcat_1000.jpg" width="500">
 
 #### Wildlife Insights
 
@@ -232,7 +232,7 @@ Formerly know as "Conservation AI".  IIUC the broader program/organization is st
 
 Platform for camera trap image management that includes AI-accelerated annotation, as well as data management and spatial analysis tools.  WI is a collaboration among several NGOs, HQ'd at [WildMon](https://wildmon.ai/), with an AI component developed at Google.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wi_screen_shot_2020-12-15_at_3.46.14_pm.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wi_screen_shot_2020-12-15_at_3.46.14_pm_1000.jpg" width="500">
 
 #### WildePod
 
@@ -240,7 +240,7 @@ Platform for camera trap image management that includes AI-accelerated annotatio
 
 Web-based image management platform built for the Felidae Conservation Fund.  Uses MD for empty/animal/blank/vehicle categorization.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildepod.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildepod_1000.jpg" width="500">
 
 #### WildObs
 
@@ -248,7 +248,7 @@ Web-based image management platform built for the Felidae Conservation Fund.  Us
 
 Australia-specific deployment of Agouti, supporting SpeciesNet, MD, and several Australia-specific models (e.g. [WildObs Wet Tropics](https://huggingface.co/Addax-Data-Science/WetTropics_WildObs/tree/main), [WildObs National](https://huggingface.co/WildObs/WildObs_National/tree/main), [AWC135](https://huggingface.co/Addax-Data-Science/AWC135-AWC-v1)).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildobs-example.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildobs-example_1000.jpg" width="500">
 
 #### WildObserve
 
@@ -258,7 +258,7 @@ Client-side app for AI-assisted image review.  Supports MD and SpeciesNet.
 
 > https://www.qsc.earth/WildObserve/index.html
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildobserve-screenshot.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildobserve-screenshot_1000.jpg" width="500">
 
 #### wildtag
 
@@ -284,7 +284,7 @@ Cloud-based platform, though I think the Stickybeak piece is a set of best pract
 
 [news story](https://www.canberratimes.com.au/story/8956392/wombat-ai-software-deployed-to-track-native-animals/), [developer's project page](https://ionata.com.au/project/wildtracker-stickybeak/)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/stickybeak.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/stickybeak_1000.jpg" width="500">
 
 #### WildTrax
 
@@ -292,7 +292,7 @@ Cloud-based platform, though I think the Stickybeak piece is a set of best pract
 
 Online platform for camera trap data management that includes automated blank/non-blank elimination (using MegaDetector), species classification (as of the time I'm writing this, two models are available: (a) MegaClassifier, and (b) a platform-specific cattle/non-cattle model).  Also manages acoustic data, with some AI functionality for acoustic data as well.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildtrax-thumb.png"  width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildtrax-thumb_640.jpg"  width="500">
 
 #### wpsWatch
 
@@ -300,7 +300,7 @@ Online platform for camera trap data management that includes automated blank/no
 
 <a href="https://wildlifeprotectionsolutions.org">Wildlife Protection Solutions</a> deploys connected cameras in protected areas to detect and combat poaching; wpsWatch is their monitoring platform, which leverages AI for both human/animal/vehicle detection (using MegaDetector) and species classification.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wps.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wps_627.jpg" width="500">
 
 #### Zamba Cloud
 
@@ -310,7 +310,7 @@ Cloud-based platform for no-code training of image and video classification mode
 
 They also maintain a [Python package](https://github.com/drivendataorg/zamba) that includes some of Zamba Cloud's functionality.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zamba-thumb.png" width="400">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zamba-thumb_800.jpg" width="400">
 
 #### Zeemaage
 
@@ -331,7 +331,7 @@ This is a bit of an outlier on this list... Zooniverse is a platform for engagin
 3. Zooniverse is at least... noodling on the idea of incorporating ML for camera trap projects, e.g. see the <a href="https://github.com/zooniverse/subject-assistant">Zooniverse subject assistant</a>.
 4. I know from anecdotal interactions that lots of Zooniverse project owners use AI to (a) remove images of humans and (b) manage the number of blanks prior to uploading images to Zooniverse.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zooniverse00.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zooniverse00_1000.png" width="500">
 
 #### Bounding Box Editor and Exporter (BBoxEE)
 
@@ -339,7 +339,7 @@ This is a bit of an outlier on this list... Zooniverse is a platform for engagin
 
 Client-side tool for semi-automated labeling of camera trap images.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image2.jpeg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image2_951.jpg" width="500">
 
 #### Declas
 
@@ -347,7 +347,7 @@ Client-side tool for semi-automated labeling of camera trap images.
 
 [Open-source](https://github.com/stangandaho/declas), cross-platform client-side tool for running MD and species classifiers.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/declas.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/declas_1000.jpg" width="500">
 
 #### Dudek AI Image Toolkit
 
@@ -355,7 +355,7 @@ Client-side tool for semi-automated labeling of camera trap images.
 
 Cloud-based platform that leverages MDv5.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/dudek.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/dudek_565.jpg" width="500">
 
 #### ecoSecrets
 
@@ -364,7 +364,7 @@ Cloud-based platform that leverages MDv5.
 
 Open-source Web app for processing camera trap images.  Docs refer to the image processing approach presented in [Zhang et al.](https://ieeexplore.ieee.org/abstract/document/7523423); MegaDetector is also mentioned in the code.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ecosecrets-docs.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ecosecrets-docs_1000.jpg" width="500">
 
 #### EventFinder
 
@@ -372,7 +372,7 @@ Open-source Web app for processing camera trap images.  Docs refer to the image 
 
 Java-based tool to separate empty from non-empty images using background subtraction and color histogram comparisons.  Also see the associated [paper](https://link.springer.com/article/10.1007/s10661-019-7518-9).  Uses MD and a custom moose/elk/deer classifier in the "EventFinder Suite" version, released in 2025.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/eventfinder.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/eventfinder_1000.jpg" width="500">
 
 #### Grizzly Systems
 
@@ -380,7 +380,7 @@ Java-based tool to separate empty from non-empty images using background subtrac
 
 They describe a device with edge inference capability ("smart trigger") and mesh networking, and AI-enabled software tools that run locally or in the cloud.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/grizzly-systems-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/grizzly-systems-2024_1000.jpg" width="500">
 
 #### PantheraIDS (Integrated Data System)
 
@@ -388,7 +388,7 @@ They describe a device with edge inference capability ("smart trigger") and mesh
 
 Image management and analysis software used at Panthera; includes machine learning functionality for blank removal, species classification, and individual ID.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/panthera-ids.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/panthera-ids_1000.jpg" width="500">
 
 #### Cacophony Project (2040) Thermal Predator Camera
 
@@ -397,7 +397,7 @@ Image management and analysis software used at Panthera; includes machine learni
 
 Thermal camera with a cloud-based AI service.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/2040-thermal.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/2040-thermal_1000.jpg" width="500">
 
 
 ### Systems that appear to be less active
@@ -416,7 +416,7 @@ App associated with [SpyPoint](https://www.spypoint.com) trail cameras, allowing
 
 Open-source, runs in Java in a browser.  Developed in consultation with Fauna & Flora International.  Preliminary integration with MegaDetector allows selective review of human/animal/empty/vehicle images.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image17.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image17_900.jpg" width="500">
 
 #### CAMinos
 
@@ -430,7 +430,7 @@ Online annotation tool that combines MDv5 with a species classifier.
 * [Video](https://www.youtube.com/watch?v=LUnNxLg2qTo&ab_channel=StevenLeung)
 * [Writeup](https://www.ischool.berkeley.edu/sites/default/files/sproject_attachments/copy_of_caminos_final_presentation.pdf)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/caminos.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/caminos_1000.jpg" width="500">
 
 #### FASTCAT-Cloud
 
@@ -438,7 +438,7 @@ Online annotation tool that combines MDv5 with a species classifier.
 
 Online platform with several custom detectors for European wildlife, trained on GBIF data, which can be accessed via a Web demo or an API.  Integrated with <a href="https://www.ispotnature.org/">iSpot</a> (an iNat-like platform for biodiversity observation logging).  Also has a human/blank model, but details are not available on the Web page.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/fastcat-cloud-detection.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/fastcat-cloud-detection_838.jpg" width="500">
 
 #### Mbaza
 
@@ -446,7 +446,7 @@ Online platform with several custom detectors for European wildlife, trained on 
 
 Open-source, client-side Shiny app that includes image review and client-side classifiers for two African ecosystems.  Code is <a href="https://github.com/Appsilon/mbaza">here</a>.  More information <a href="https://appsilon.com/mbaza-shiny-app-case-study/">here</a>, <a href="https://appsilon.com/applying-ai-to-nature-conservation/">here</a>, and <a href="https://appsilon.com/gabon-wildlife-ai-for-biodiversity-conservation/">here</a>.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/mbaza1.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/mbaza1_800.png" width="500">
 
 #### MooseDar
 
@@ -476,7 +476,7 @@ Web-based platform for processing camera trap images, targeted for Southern Afri
 
 Not to be confused with [Wild.ID](https://github.com/ConservationInternational/Wild.ID) (a desktop tool for camera trap image processing that was used by the TEAM Network prior to Wildlife Insights) or [Wild-ID](https://faculty-directory.dartmouth.edu/douglas-thomas-bolger) (a desktop tool to accelerate the identification of individual animals).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildid-thumb.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildid-thumb_1000.jpg" width="500">
 
 #### Wildlife Institute of India CaTRAT
 
@@ -509,7 +509,7 @@ Cloud-based, AI-enabled system for camera trap image processing.  Integrated wit
 
 AI-driven tool for camera trap image review, with spatial analytics.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/decatron.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/decatron_784.jpg" width="500">
 
 #### RECONN.AI
 
@@ -517,7 +517,7 @@ AI-driven tool for camera trap image review, with spatial analytics.
 
 Cloud-based tool that includes a detector and species classifier.  Documentation suggests the classifier is tailored for the American Midwest.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/reconn-ai.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/reconn-ai_1000.jpg" width="500">
 
 #### ClassifyMe
 
@@ -525,7 +525,7 @@ Cloud-based tool that includes a detector and species classifier.  Documentation
 
 Thick-client tool that allows a menu of Yolov2-based models.  Five models are provided out of the gate, trained primarily on open data sets (Snapshot Serengeti, Caltech Camera Traps, Snapshot Wisconsin).  Downloadable by request.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/classifyme.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/classifyme_699.jpg" width="500">
 
 #### Mala ML
 
@@ -539,7 +539,7 @@ AI-accelerated review tool that advertises both browser-based and desktop experi
 
 System for removing false positives from camera trap image collections. Unclear if this is automated or manual; I think manual.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image3.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image3_740.jpg" width="500">
 
 <!--
 
@@ -549,7 +549,7 @@ System for removing false positives from camera trap image collections. Unclear 
 
 TF model and maybe front-end, with plans to build a smart camera trap. Not sure how far along they are, but their Web page is nice, and they definitely make stuff, since they made this neat [waterproof scale for penguins](https://blog.synapse.com/post/how-much-does-a-magellanic-penguin-weigh).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image1.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image1_986.jpg" width="500">
 
 -->
 
@@ -747,7 +747,7 @@ Module that attaches to existing camera traps to provide connectivity and AI.
 
 Not related to this [other smart camera trap also called "Sentinel"](https://www.publish.csiro.au/wr/WR22183).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sentinel.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sentinel_500.jpg" width="500">
 
 #### TrailGuard AI
 
@@ -771,7 +771,7 @@ AI-enabled camera trap for automated invasive predator control in Australia.
 
 AI-enabled camera trap with acoustic deterrent, used to deter wildlife from transportation corridors or human-wildlife conflict scenarios.  ([Story](https://www.alstom.com/press-releases-news/2026/5/alstom-and-flox-intelligence-revolutionise-rail-safety-launch-ground-breaking-trials-ai-system-protect-wildlife-railways-and-enhance-passenger-safety) about using Flox to deter wildlife from train tracks in Sweden.)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/flox-header.webp" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/flox-header_1000.jpg" width="500">
 
 #### Instant Detect
 
@@ -779,7 +779,7 @@ AI-enabled camera trap with acoustic deterrent, used to deter wildlife from tran
 
 Connected camera that runs a human/animal detector on device, then transmits images via LoRa to a base station, which transmits images via Iridium.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/instant-detect-htp-700.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/instant-detect-htp-700_700.jpg" width="500">
 
 #### DeterCam
 
@@ -787,7 +787,7 @@ Connected camera that runs a human/animal detector on device, then transmits ima
 
 AI-enabled, connected camera for real-time deterrence (camera also has an audible alarm on it).  Not a lot of detail is available about the AI, but the docs say that "the DeterCam utilizes edge AI to accurately detect and classify 29 distinct animal species".
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/detercam.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/detercam_681.jpg" width="500">
 
 #### Insect Detect
 
@@ -795,7 +795,7 @@ AI-enabled, connected camera for real-time deterrence (camera also has an audibl
 
 AI-enabled, RPi-based camera trap for insect monitoring.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/insect-detect.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/insect-detect_1000.png" width="500">
 
 
 ### Smart camera traps that might not be available...
@@ -808,7 +808,7 @@ AI-enabled, RPi-based camera trap for insect monitoring.
 
 AI-enabled camera with detection and classification capabilities.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/uidaho-ai-camera.jpg" width="400">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/uidaho-ai-camera_800.jpg" width="400">
 
 #### RobotEye Kapan
 
@@ -834,7 +834,7 @@ AI-enabled camera trap designed for backyard wildlife monitoring.  Still concept
 
 Web page says: "Adapted from Panthera's previous camera traps, the PoacherCam has a groundbreaking new feature: its motion-triggered detection system can now instantly distinguish between people and animals—the world's first camera to do so." This was from a 2015 blog post, unclear what the status is.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image10.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image10_831.jpg" width="500">
 
 ## Manual labeling tools people use for camera traps
 
@@ -860,7 +860,7 @@ Software package and Smithsonian-hosted storage. All labeling happens through th
 
 I've worked with a lot of camera trap data, and I will say that because the tool enforces consistent metadata at the time of labeling, in terms of organization and matching images to labels, data coming through eMammal is an order of magnitude cleaner than anything I've worked with from any other source. eMammal metadata is provided in the Camera Trap Metadata Standard (XML variant).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image13.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image13_580.jpg" width="500">
 
 #### Carnassial (Cascades Carnivore Project)
 
@@ -874,13 +874,13 @@ Offshoot of TimeLapse2; both git pages acknowledge the divergence and refer to d
 
 Thick-client Java-based tool. Open-source.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sparcd.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sparcd_1000.jpg" width="500">
 
 #### Reconyx MapView
 
 > <https://www.reconyx.com/software/mapview>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image20.jpeg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image20_1000.jpg" width="500">
 
 #### CameraSweet
 
@@ -894,7 +894,7 @@ Series of command-line tools for image organization and annotation used by the S
 
 Thick-client Windows tool for tagging camera trap images.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zip-classifier.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zip-classifier_1000.jpg" width="500">
 
 ### Tools that appear to be less active
 
@@ -906,7 +906,7 @@ Thick-client (Windows) tool for image management, annotation, and spatial analys
 
 > <http://biodiversityinformatics.amnh.org/ml4conservation/animal-detection-network/species-identification-localization/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image15.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image15_654.jpg" width="500">
 
 #### Vixen
 
@@ -914,7 +914,7 @@ Thick-client (Windows) tool for image management, annotation, and spatial analys
 
 Open-source, multi-platform, thick-client (Python). As of 8/22, this appears to have been last updated in \~2019.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image18.jpeg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image18_1000.jpg" width="500">
 
 #### Aardwolf2
 
@@ -926,7 +926,7 @@ As of version 2, this is browser-based (but runs locally) (v1 was a thick-client
 
 As of 8/22, last update appears to be \~2017.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image16.jpeg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image16_975.jpg" width="500">
 
 #### Camera Base
 
@@ -1113,7 +1113,7 @@ The cats in their study area were too similar to identify individuals, but they 
 
 Study code is [here](https://github.com/AlexJPaton/ThreeHummock).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/paton-2026.gif" width="600">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/paton-2026_1172.jpg" width="600">
 
 
 <br/>**Yamashita TJ, Tanner AM, Tanner EP, Scognamillo DG, Tewes ME, Young Jr JH, Lombardi JV. At the intersection of soundscapes and roads: Quantifying anthrophony's influence on wildlife crossing structure use. Ecological Applications. 2026 Jan;36(1):e70192.**
@@ -1183,7 +1183,7 @@ Worked with 220 camera trap videos from 65 locations in Cote d'Ivoire.  A refere
 
 Used MD to crop animals, then used SAM to get instance masks, then used DPT/DA to estimate depth.  Found that DPT provided better depth, although DA provided more fine-grained detail.  Using DPT gave abundance estimates "well inside the uncertainty cone of CTDS".
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/raynes-2026-depth.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/raynes-2026-depth_1000.jpg" width="500">
 
 
 <br/>**Sharpe CR, Hill RA, Diggins SY, Stephens PA. Camera trapping for small mammals: the case of a non-native shrew. European Journal of Wildlife Research. 2026 Feb;72(1):20.**
@@ -1195,7 +1195,7 @@ Used MD to crop animals, then used SAM to get instance masks, then used DPT/DA t
 
 Used small baited boxes, deployed 12 cameras at each of eight sites (108 unique locations total).  Used MammalWeb (which used MegaDetector) to process images, assessed a subset of sequences to evaluate MD performance, found that "Of sequences that Megadetector classifies as containing ‘Nothing’ (936 sequences), there were only 18 in which C.S. alternatively identified an animal".  (Breaking the fourth wall: I'm pleasantly surprised by this!  I'm usually quite cautious about encouraging anyone to use MD for small animal cameras.)  All that said, these boxes are not super-prone to false positives, so MD only reduced their total number of sequences from ~50k to ~47k.  MD version unspecified, but the threshold of 0.1 implies MDv5.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sharpe-small-mammals-2026.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sharpe-small-mammals-2026_1000.jpg" width="500">
 
 
 <br/>**Hughes C, Caouette A, Lorentz B, Scherger J, Becker M, Harrison WC. Lessons Learned for Using Camera Traps to Understand Human Recreation: A Case Study from the Northern Rocky Mountains of Alberta, Canada. Land. 2026 Jan 7;15(1):120.**
@@ -1251,7 +1251,7 @@ independent frugivory events involving 19 bird species and 12 fruiting tree spec
 
 35 cameras total across three sites, pointing inward at trees, captured three photos and a 10s video.  Used MegaDetector for blank elimination, reviewed behaviors in videos in Timelapse.  If I'm reading their description right, they manually reviewed 1% of images from each monitoring site, and adjusted their MD threshold to ensure 95% recall.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/liu-frugivory-2026.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/liu-frugivory-2026_1000.jpg" width="500">
 
 
 <br/>**Yousif H, Al-Milaji Z. Image classification and object detection complexity optimization: Exploring deep learning models on camera trap and surveillance clips. Results in Control and Optimization. 2026 Jan 3:100654.**
@@ -1264,7 +1264,7 @@ Evaluate on Missouri Camera Traps, as well as surveillance videos.
 
 Their initial CNN (for choosing CNN resolution) is AlexNet trained on Snapshot Serengeti.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/yousif-objectness-2026.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/yousif-objectness-2026_1000.jpg" width="500">
 
 
 <br/>**Sha L, Tian Y, Zhang J. GDP-CT: Grouped data pruning for camera trap. Expert Systems with Applications. 2026 Mar 1;299:130234.**
@@ -1309,7 +1309,7 @@ Propose a pipeline for rapid semi-automated labeling of camera trap images for t
 
 Code is [here](https://github.com/DavidBolduc/From_images_to_YOLO_pipeline).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/bolduc-2026.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/bolduc-2026_673.jpg" width="500">
 
 
 <br/>**Zampetti A, Santini L, Baltzinger C, Beirne C, Bowler MT, Cedeño-Panchez BA, Ferreiro-Arias I, Forget P-M, Guilbert E, Kemp YJM, Paltrinieri L, Ortiz I, Peres CA, Scabin AB, Benítez-López A. Introducing TropiCam-AI: An automated classifier of Neotropical arboreal mammals and birds from camera-trap images. Methods in Ecology and Evolution. 2026.**
@@ -1341,7 +1341,7 @@ They train a classifier using a frozen DINOv2 backbone, and they do a sim-to-rea
 
 Synthetic data is [here](https://huggingface.co/datasets/BrundageLab/synthetic_wildlife_health).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/brundage-synthetic-2026.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/brundage-synthetic-2026_1000.jpg" width="500">
 
 
 <br/>**Picek L, Straka J, Jirik M, Belotti E, Duľa M, Krausová J, Bojda M, Cermak V, Bufka L, Dvořák R, Hrdý L. Czechlynx: A dataset for individual identification and pose estimation of the eurasian lynx. Scientific Data. 2026 Feb 24.**
@@ -1357,7 +1357,7 @@ They also describe a pipeline for generating synthetic images (with Unity, not w
 
 Dataset is [here](https://zenodo.org/records/17592004).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/picek-czechlynx-2026.png" width="600">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/picek-czechlynx-2026_1200.jpg" width="600">
 
 
 <br/>**Potash AD, Jones M, Kirkland M, Cole J, Hart K, McCleery R. Not So Fatal Attraction: Captive Female Burmese Python Lures Do Not Improve Wild Python Detection. Southeastern Naturalist. 2026 May;25(2):191-200.**
@@ -1483,14 +1483,14 @@ The AI pipeline uses MDv5a (with a threshold of 0.15) and SpeciesNet, with [sequ
 
 A subset of the images from this paper were [released on LILA](https://lila.science/datasets/wsu-lynx/).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/thornton-2026-graphical-abstract.jpg" width="750">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/thornton-2026-graphical-abstract_1500.jpg" width="750">
 
 
 <br/>**Fergus P, Stephens P, Hill RA, Oliver L, Appleby K, Beatham S, Walsh ND, Nixon S, Matthews N, Sutherland C, Hitchcock K. Democratising Camera Trap AI: An Open-Source Model for Detecting UK Mammals. arXiv, 2026.**
 
 Train a YOLOv26x detector on ~48k labeled images from the UK, on 28 animal categories (18 mammals, 10 birds).  ONNX model weights are available [here](https://traptracker.co.uk/uk-mammals-model-card/).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/fergus-2026-uk-mammals.png" width="750">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/fergus-2026-uk-mammals_1356.jpg" width="750">
 
 
 <br/>**Haucke T, Harrell L, Shen Y, Klein L, Rolnick D, Gillespie LE, Beery S. Seeing Above and Below the Canopy: Modeling and Interpreting Species Occupancy with Multimodal Habitat Representations. bioRxiv 2025.09.06.674602.**
@@ -1507,7 +1507,7 @@ For camera trap images, they compare a bunch of feature extractors (DINOv2, BioC
 
 For satellite images, they also compare a bunch of feature spaces (AlphaEarth, TESSERA, DINOv2, TaxaBind, Prithvi, Galileo, Satbird).  They find that AlphaEarth performs best overall, but not by a huge margin. 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/haucke-2026-occupancy.png" width="700">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/haucke-2026-occupancy_1147.jpg" width="700">
 
 
 <br/>**Rajmohan PP, Sharma R, Amir Z, Bruce T, Brook BW, Morris D, Luskin MS. AI and computer vision for wildlife identification in camera trap images: Fine-tuning SpeciesNet outperforms local models for species classification. Science of The Total Environment. 2026 Aug 1;1042:181926.**
@@ -1521,7 +1521,7 @@ Compare (a) SpeciesNet out of the box (with the default Australia geofence), (b)
 
 Fine-tuning code is [here](https://github.com/WildObs/SpeciesNet-FineTuning).  Fine-tuned model weights are [here](https://huggingface.co/WildObs/WildObs_QLD_WetTropics/tree/main).  Training images are available on the [WildObs](https://www.wildobs.org.au/) platform.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rajmohan-2026-finetuning.jpg" width="700">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rajmohan-2026-finetuning_1400.jpg" width="700">
 
 
 <br/>**Atzeni L, Janchivlamdan C, Choijin B, Khurelbaatar A, Tserendorj U, Ganbold D, Krofel M, Augugliaro C. At the edge of persistence: Climate change threatens habitat and connectivity of the Gobi bear in the Mongolian desert. Preprint, 2026.**
@@ -1772,7 +1772,7 @@ They propose a two-model ensemble, where the first model classifies objects base
 
 They used MDv5 for initial labeling, and after comparing other approaches, all models are also fine-tuned MDv5 instances.  Specifically, they froze the first 10 layers of MDv5, and trained for 300 epochs.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/41598_2025_90249_Fig2_HTML.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/41598_2025_90249_Fig2_HTML_1000.jpg" width="500">
 
 
 <br/>**Tjaden-McClement K, Gharajehdaghipour T, Shores C, White S, Steenweg R, Bourbonnais M, Konanz Z, Burton AC. Mixed evidence for disturbance-mediated apparent competition for declining caribou in western British Columbia, Canada. The Journal of Wildlife Management. 2025:e70040.**
@@ -1831,7 +1831,7 @@ Use camera traps to assess the importance of apparent competition and other ecol
 
 Used MDv4.1 in WildTrax to eliminate blanks, and used the image blurring functionality in WildTrax to blur human images.  They used a threshold of 0.15 for blank removal.  Highlight that in open tundra environments, nearby caribou are detected effectively, but MD will miss very distant caribou.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/jolin-2025-caribou.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/jolin-2025-caribou_1000.jpg" width="500">
 
 
 <br/>**Neave G, Murphy B, Rangers T, Davies H. Exotic megaherbivores as ecosystem engineers in Australian savannas: do they facilitate predator movement?  Authorea preprint, 2025.**
@@ -1955,7 +1955,7 @@ Code is [here](https://github.com/gdussert/MCA_Classifier).
 
 Data (distilled from LILA data) is [here](https://zenodo.org/records/15736090).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/dussert-2025-attention.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/dussert-2025-attention_992.jpg" width="500">
 
 
 <br/>**Stewart PS, Hill RA, Oduor AM, Stephens PA, Whittingham MJ, Dawson W. Multi-Species Impacts of Invasive Opuntia Cacti on Mammal Habitat Use. Ecology Letters. 2025 Jul;28(7):e70163.**
@@ -1967,7 +1967,7 @@ Evaluate the impacts of an invasive cactus on 12 mammals in Laikipia County, Ken
 
 Zooniverse project is [here](https://www.zooniverse.org/projects/peter-dot-stewart/prickly-pear-project-kenya).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/stewart-cacti-2025.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/stewart-cacti-2025_664.jpg" width="500">
 
 
 <br/>**Boscoe B, Johnson S, Osborn A, Campbell C, Mager K. GreenCrossingAI: A Camera Trap/Computer Vision Pipeline for Environmental Science Research Groups. arXiv, July 2025.**
@@ -2009,7 +2009,7 @@ Compared volunteers and AI on classification accuracy: found that volunteers had
 
 Also compared occupancy analyses using volunteer labels and both classifiers.  There wasn't a consistent theme here across taxa, volunteers and AI each over- or under-estimated occupancy for some taxa.  Found that precision was the strongest driver of model accuracy.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/santoro-2025-mee370132-fig-0004-m.jpg" width="350">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/santoro-2025-mee370132-fig-0004-m_700.jpg" width="350">
 
 
 <br/>**Hoefer S, Allen-Ankins S, McKnight DT, Nordberg EJ, Schwarzkopf L. Sensors versus surveyors: Comparing passive acoustic monitoring, camera trapping and observer-based monitoring for terrestrial mammals. Methods in Ecology and Evolution. 2025.**
@@ -2154,7 +2154,7 @@ Used MDv5a and Timelapse with a threshold of ~0.55; they indicate that MD was "9
 
 Develop a novel method for visitor counting at five locations in a national park in Spain; cameras were a mix of IP cameras and traditional camera traps, all collecting video.  Count humans based on traversal events across vertical lines within the frame.  Because they are processing high-frame-rate video, they train a variety of custom YOLOv8/v9/v10 models) rather than using MD.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/moreno-2025-1-s2.0-S2213078025000362-gr4_lrg.jpg" width="350">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/moreno-2025-1-s2.0-S2213078025000362-gr4_lrg_700.jpg" width="350">
 
 
 <br/>**Brenner LJ, Rindlaub N, Matos J, Meyler S, Pollock S, Schuetzenmeister F, Holmes ND. Real-time island biosecurity surveillance: evaluating a wireless camera network for AI-assisted early detection of invasive mammals on Santa Cruz Island, CA. Western North American Naturalist. 2025 May;85(2):365-75.**
@@ -2188,7 +2188,7 @@ An alternative version appeared as:
 
 Homet P, Isla J, Jácome-Flores M, Mendoza I, Quintero E, Rodríguez-Sánchez F, Villalva P, Jordano P. a comprehensive, multi-method dataset of plant-frugivore interactions in a Mediterranean hotspot. Scientific Data, 2026.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/villalva-plants-2025.jpg" width="700">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/villalva-plants-2025_1095.jpg" width="700">
 
 
 <br/>**Rudebjer D, Tångring T. Smartphone-Based Camera Traps: On-Device Wildlife Detection: Comparing Detection Accuracy, Bandwidth Efficiency, and Per-formance Against Traditional Camera Traps.  MS tehsis, Linkoping University, 2025.**
@@ -2214,7 +2214,7 @@ The main contribution is not a particular encoder or similarity metric, rather t
 
 [This repo](https://github.com/pxpana/SSLWildlife) is linked from the paper, but the repo is empty as of 2025.11.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/muthivi-2025.jpg" width="700">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/muthivi-2025_1384.jpg" width="700">
 
 
 <br/>**Stubbs J, Balasubramaniam S, Khuvis S, Withana S, Vallabhajosyula MS, Cardone R, Garcia C, Freeman N, Guzman C, Plale B, Ramnath R. ML Field Planner: Analyzing and Optimizing ML Pipelines For Field Research. In Practice and Experience in Advanced Research Computing 2025: The Power of Collaboration 2025 Jul 20 (pp. 1-9).**
@@ -2253,7 +2253,7 @@ Re: detection... "our model had similar sensitivity to the MegaDetector v5 model
 
 Code is [here](https://github.com/sullichrosu/Njobvu-AI).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/appel-njobvu-2025.png" width="600">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/appel-njobvu-2025_862.jpg" width="600">
 
 
 <br/>**Katayama LS. Wild Ungulate Impacts on Ranchlands and Across Managed Landscapes in the Hawaiian Islands.  Master's thesis, University of Hawai'i at Manoa.  2025.**
@@ -2341,7 +2341,7 @@ Compared to SpeciesNet, found that SpeciesNet did OK, but worse than RFNE (.97 F
  
 Code is [here](https://code.usgs.gov/vtcfwru/deepfaune-new-england).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/clarfeld-dfne-2026.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/clarfeld-dfne-2026_1000.jpg" width="500">
 
 
 <br/>**Magaldi H, Cornette R, Tibesigwa JJ, Katumba R, Rugonge H, Amarasekaran B, Anderson N, Cappelle N, Cardoso AW, Cornélis D, Deschner T, Fonteyn D, Garriga RM, van Lunteren P, Rufray X, Vanthomme H, Zwerts JZ, Krief S. DeepForestVision: Automated wildlife identification for camera traps of African tropical forests. Ecological Solutions and Evidence, 2025.**
@@ -2387,7 +2387,7 @@ Describe the [PanAf20K dataset](https://obrookes.github.io/panaf.github.io/), wi
 
 Report benchmark results for ape detection and behavior recognition.  For detection, compare MegaDetector to several COCO-pretrained, fine-tuned detectors.  Fine that MD performs best in terms of overall mAP, but custom models trained for this task perform better for small objects and at very high recalls.  Compare a variety of architectures for behavior recognition, but results are complex and there's not a single winner.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/panaf20k.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/panaf20k_1000.jpg" width="500">
 
 
 <br/>**Smith J, Wycherley A, Mulvaney J, Lennane N, Reynolds E, Monks CA, Evans T, Mooney T, Fancourt B. Man versus machine: cost and carbon emission savings of 4G-connected Artificial Intelligence technology for classifying species in camera trap images. Scientific Reports. 2024 Jun 24;14(1):14530.**
@@ -2420,7 +2420,7 @@ That's a lot of modalities!
 
 Code is [here](https://github.com/Nature40).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zeuss-nature40-camera-traps.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zeuss-nature40-camera-traps_1000.jpg" width="500">
 
 
 <br/>**Liu L, Mou C, Xu F. Improved Wildlife Recognition through Fusing Camera Trap Images and Temporal Metadata. Diversity. 2024 Feb 23;16(3):139.**
@@ -2429,7 +2429,7 @@ Code is [here](https://github.com/Nature40).
 
 Integrate time metadata (as a cyclical encoding from midnight to midnight) directly into a modified ResNet-50 ("Temporal-SE-ResNet50").  Evaluate on Snapshot Cambdeboo, Snapshot Serengeti, and Snapshot Mountain Zebra.  Looks like their splitting was random (i.e., not by location).  Operated at 224x224.  Achieved a bump of a couple percent using timestamps, though it's hard to say whether that would hold when validating across locations.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/liu-diversity-16-00139-g002.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/liu-diversity-16-00139-g002_800.jpg" width="500">
 
 
 <br/>**Bakana SR, Zhang Y, Twala B. WildARe-YOLO: A lightweight and efficient wild animal recognition model. Ecological Informatics. 2024 Feb 23:102541.**
@@ -2445,7 +2445,7 @@ Introduce modifications to YOLOv5s (as in, literally modifying the backbone, thi
 
 Propose methods for individual ID of ringed seals in camera trap images.  First segment with a Mask R-CNN that was fine-tuned on a very similar species, then use a custom U-Net to segment edges in the masked seal, then use both [HardNet](https://arxiv.org/abs/1705.10872) (trained on matching image pairs) and [AffNet](https://github.com/ducha-aiki/affnet) to extract features that are used for querying the database of individuals.  Evaluate on a dataset of 2080 images of 57 individuals.  Find that their method outperforms HotSpotter on top-1, top-3, and top-5 accuracy metrics.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/nepovinnykh-seals.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/nepovinnykh-seals_972.jpg" width="500">
 
 
 <br/>**Straka J, Hruz M, Picek L. The Hitchhiker's Guide to Endangered Species Pose Estimation. In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision 2024 (pp. 50-59).**
@@ -2454,7 +2454,7 @@ Compare methods for pose estimation on species for which we don't have lots of l
 
 Code for image generation is [here](https://github.com/strakaj/Synthetic-animal-pose-generation).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/straka-synthetic-lynx.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/straka-synthetic-lynx_746.jpg" width="500">
 
 
 <br/>**Schindler F, Steinhage V, van Beeck Calkoen ST, Heurich M. Action Detection for Wildlife Monitoring with Camera Traps Based on Segmentation with Filtering of Tracklets (SWIFT) and Mask-Guided Action Recognition (MAROON). Applied Sciences. 2024 Jan 6;14(2):514.**
@@ -2465,7 +2465,7 @@ Build on their previous segmentation/tracking work ([SWIFT](https://www.scienced
 
 Also see the first author's PhD thesis (Schindler F. Instance Segmentation, Tracking and Action Detection of Animals in Wildlife Videos.  Doctoral dissertation, Universitäts-und Landesbibliothek Bonn, 2024).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/swift-maroon-behavior.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/swift-maroon-behavior_1000.jpg" width="500">
 
 
 <br/>**Nazir S, Kaleem M. Object classification and visualization with edge artificial intelligence for a customized camera trap platform. Ecological Informatics. 2024 Jan 2:102453.**
@@ -2479,7 +2479,7 @@ Train models to classifier weather conditions from camera trap images in South A
 
 Data is [here](https://zenodo.org/records/10137731).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/alison-2024.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/alison-2024_1000.jpg" width="500">
 
 
 <br/>**Mao W, Li G, Li X. Improved Re-Parameterized Convolution for Wildlife Detection in Neighboring Regions of Southwest China. Animals. 2024 Apr 10;14(8):1152.**
@@ -2495,7 +2495,7 @@ Modify YOLOv5s to improve performance on a camera trap dataset of 14k images in 
 
 They refer to their modified YOLOv5s as "WL-YOLO"; the overall structure is the same, but each module has been replaced.  Report a significant speedup and an increase in mAP compared to YOLOv5s, and report mAP comparable to a \~50x larger Faster R-CNN implementation.  Train/val/test split appears to have been by image, not by sequence or location, so YMMV.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/remotesensing-16-01350-g012.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/remotesensing-16-01350-g012_1000.jpg" width="500">
 
 
 <br/>**Tjaden-McClement, K. G. (2024). Understanding drivers of caribou decline and feral horse dynamics in the Chilcotin Plateau of British Columbia (Doctoral dissertation, University of British Columbia). 2024.**
@@ -2605,7 +2605,7 @@ Compare downward-facing camera traps with live trapping for estimating rodent oc
 
 Oooh, it's fun when there's a paper that's neither about detection nor species classification.  Here they train a detector for agamas in images from an enclosure, then classify their thermoregulation behavior.  Trained Faster R-CNN on \~30k annotations generated in LabelImg.  Splitting is random.  Images are cropped according to the detector, and a ResNet-101 is trained to classify (a) whether the lizard is in sun or shade (so explicitly classifying something about the background microhabitat within the box) and (b) color (which is time-varying in this species).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/shermeister_2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/shermeister_2024_567.jpg" width="500">
 
 
 <br/>**Yang Z, Tian Y, Zhang J. Adaptive image processing embedding to make the ecological tasks of deep learning more robust on camera traps images. Ecological Informatics. 2024 Jun 29:102705.**
@@ -2614,7 +2614,7 @@ Present a deep-learning-based image filtering approach to improve camera trap im
 
 ![LILA](https://img.shields.io/badge/-LILA-4444aa)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/yang_adaptive_2024.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/yang_adaptive_2024_1000.jpg" width="500">
 
 
 <br/>**Tam J, Kay J. Comparing fine-grained and coarse-grained object detection for ecology. arXiv preprint arXiv:2407.00018. 2024 May 6.**
@@ -2632,7 +2632,7 @@ Compare species-level classification with classifying higher-level categories.  
 
 Train a model to classify which side of the animal is visible in an image, to facilitate individual ID.  Use a dataset of 26k images from 50 species (not camera traps), to train; specifically used ARTW, Animal Pose Dataset, AP-10k, and Stanford Dogs.  Cropped images with MegaDetector, trained ResNet-50, MobileNetV2, and EfficientNetV2-S.  Validated on (1) leopards and bobcats from AP-10k (not camera traps) and (2) a private dataset of lynx in Germany (camera traps).  EfficientNetV2-S outperformed the other architectures.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/suessle_flank_2024.png" width="300">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/suessle_flank_2024_600.jpg" width="300">
 
 
 <br/>**Park S, Cho M, Kim S, Choi J, Song W, Kim W, Song Y, Park H, Yoo J, Seo SB, Park C. Exploring the potential application of a custom deep learning model for camera trap analysis of local urban species. Landscape and Ecological Engineering. 2024 Jul 22:1-0.**
@@ -2653,7 +2653,7 @@ Images are available [here](https://figshare.com/s/3552bd60cffd3a850f48).
 
 Compare different approaches to drawing a user's attention to a MegaDetector-identified animal in an image, specifically compare (1) boxes with varying degrees of padding and (2) blurring the image outside of the box.  Present iWildCam images to 57 participants.  Find that speed and accuracy of review are improved when boxes are padded, but the effect is only significant when the animal is subtle in the first place.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/werner_2024.jpeg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/werner_2024_1000.jpg" width="500">
 
 
 <br/>**Velasco-Montero D, Fernández-Berni J, Carmona-Galán R, Sanglas A, Palomares F. Reliable and efficient integration of AI into camera traps for smart wildlife monitoring based on continual learning. Ecological Informatics. 2024 Sep 8:102815.**
@@ -2687,7 +2687,7 @@ Propose a novel ensembling method (WildFusion) for individual animal ID that com
 
 Datasets are published [here](https://github.com/WildlifeDatasets/wildlife-datasets), code [here](https://github.com/WildlifeDatasets/wildlife-tools).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cermak-individual-id-2024.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cermak-individual-id-2024_1000.jpg" width="500">
 
 
 <br/>**Schneider D, Lindner K, Vogelbacher M, Bellafkir H, Farwig N, Freisleben B. Recognition of European mammals and birds in camera trap images using deep neural networks. IET Computer Vision. 2024.**
@@ -2701,7 +2701,7 @@ Use MDv5a for detection; classify within boxes (after resizing to 224x224).  Tra
 
 Code is available [here](https://github.com/umr-ds/Mammal-Bird-Camera-Trap-Recognition).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/schneider-2024.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/schneider-2024_1000.jpg" width="500">
 
 
 <br/>**McIntire SE. Woody Plant Expansion Drives Habitat Use in a Predator Community and Increases Rates of Nest Predation for an At-Risk Species (Master's thesis, University of Idaho). 2024.**
@@ -2736,7 +2736,7 @@ Present two strategies for improving counting performance (beyond just counting 
 
 Evaluate on a 13k image subset of iWildCam, and an 11k image non-public dataset from Missouri.  Demonstrate reduced counting error when combining MD with their heuristics.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wang-2024-flow.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wang-2024-flow_1000.jpg" width="500">
 
 
 <br/>**Serra A. An Investigation of Nocturnal Activity in American Pikas (Ochotona princeps) Using Camera Traps Along a Temperature Gradient.  Honors thesis, University of Colorado, 2024.**
@@ -2746,7 +2746,7 @@ Evaluate on a 13k image subset of iWildCam, and an 11k image non-public dataset 
 
 Collected data from camera traps facing pika haypiles over two years at eight sites in Colorado.  Used MD to eliminate blanks, with a 50% confidence threshold (hopefully that was MDv4, that's a very high threshold for MDv5, especially given the small size of the focal species).  Reviewed images in Timelapse.  Found that "pika activity, both during daytime and nighttime were inversely related with mean daytime temperatures across the temperature/elevation gradient".
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/serra-pikas-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/serra-pikas-2024_907.jpg" width="500">
 
 
 <br/>**Mustafić S, Dachs D, Prüller R, Schöggl F, Perko R. Improving Wildlife Management with AI: Species Detection and Classification from Camera Trap Data.  CamTrapAI workshop, 2024.**
@@ -2771,7 +2771,7 @@ Installed two cameras on the trunks of 12 oak trees in France, collected data fo
 
 Originally published with the title "Accuracy in bird predation assessment: Camera traps testing the efficacy of plasticine caterpillars as prey models".
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/schille-2024-birds.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/schille-2024-birds_1000.jpg" width="500">
 
 
 <br/>**Alipio C, McCullah-Boozer MR, Gaete CL, Hall LK. Spatiotemporal partitioning between the endangered San Joaquin kit fox and a novel mesocarnivore community in the urban environment as revealed by camera traps. Global Ecology and Conservation. 2024 Sep 10:e03184.**
@@ -2819,7 +2819,7 @@ Use copy-paste augmentation to fine-tune models on novel backgrounds.  Work with
 
 Use [U-2-Net](https://github.com/xuebinqin/U-2-Net) to segment foregrounds from the boxes, and splat them onto novel backgrounds, then train YOLOv5 (doesn't specify which YOLOv5).  Found a boost when using synthetic images to train for new locations.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/mesnage-2024-copy-paste.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/mesnage-2024-copy-paste_916.jpg" width="500">
 
 
 <br/>**Tam J, Kay J. Comparing fine-grained and coarse-grained object detection for ecology. arXiv preprint arXiv:2407.00018. 2024 May 6.**
@@ -2877,7 +2877,7 @@ Also evaluate zero-shot classification using LLMs.  Specifically, they evaluate 
 
 They find that DINOv2 competes well with fully-supervised models.  BioCLIP did not work as well.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/vyskocil-zeroshot-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/vyskocil-zeroshot-2024_871.jpg" width="500">
 
 
 <br/>**Watkins J. Evaluating Risk to Koalas from Wild Canids in Southeast Queensland Using Remote Sensing and Machine Learning.  Doctoral dissertation, Queensland University of Technology. 2024.**
@@ -2895,7 +2895,7 @@ Describe a hybrid pipeline for analyzing Snapshot Safari data, in which AI provi
 
 In general found that the pipeline achieved high accuracy overall, despite AI performing poorly on rare species.  In one corner case, the hybrid error was higher than the AI error, because humans tend to mislabel aardwolves as striped hyena.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/huebner-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/huebner-2024_1000.jpg" width="500">
 
 
 <br/>**Tjaden-McClement KG. Understanding drivers of caribou decline and feral horse dynamics in the Chilcotin Plateau of British Columbia. MS dissertation, University of British Columbia, 2024.**
@@ -3031,7 +3031,7 @@ Used 36 camera traps (9420 wildlife events) to monitor wildlife behavior at the 
 
 Used MD for blank elimination; this is not discussed directly in the paper, but is mentioned in the acknowledgments and in private communication.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/harrity-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/harrity-2024_615.jpg" width="500">
 
 
 <br/>**Hickling GJ, Day TD. Brushtail possums (Trichosurus vulpecula) dominate dama wallabies (Notamacropus eugenii) and Bennett’s wallabies (Notamacropus rufogriseus) at bait feeders: implications for invasive species management. Wildlife Research. 2024 Aug 8;51(8).**
@@ -3088,7 +3088,7 @@ For some sites, images were reviewed without AI; for sites in one park, they use
 
 This paper isn't exactly about camera traps; they analyze DSLR images of dense bird flocks.  But it's close, and it uses MD, so, close enough.  The main contribution is a [dataset](https://iab-rubric.org/resources/wildlife-dataset/birdcollect) of 2500 point-annotated images, along with benchmarks for counting, segmentation, species classification, and density estimation.  Used MD to crop birds for the species classification benchmark.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/birdcollect.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/birdcollect_778.jpg" width="500">
 
 
 <br/>**Eriksson M. From Pixels to Predators: Wildlife Monitoring with Machine Learning. MS Thesis, Linköping University, 2024.**
@@ -3164,7 +3164,7 @@ I can't actually see the whole document, but the preview includes the acknowledg
 
 Investigated the impact of mammalian and avian predators on reproductive success of three Hawaiian waterbirds; found that mammals (particularly mongoose) had the highest impact on all three species.  Used both visual inspection and camera traps.  Used MD (unspecified version, threshold 0.5) to discard non-animal images; reviewed images in Timelapse.  Reviewed a subset (>1M) above-threshold images to verify that they contained animals, and a subset (100k) below-threshold images to verify that they didn't contain animals.  I couldn't find the total number of images, but if 1.1M is the subset they reviewed for accuracy, this must have been a very large dataset!
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/botet-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/botet-2024_910.jpg" width="500">
 
 
 <br/>**Speiser J. Methods for Optimizing Detection and Evaluating Habitat Use of North American River Otters in South Dakota.  MS thesis, South Dakota State University, 2024.**
@@ -3214,7 +3214,7 @@ Process MDv5 crops, not whole images (0.7 threshold).
 
 Code is [here](https://github.com/Julian075/CATALOG).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/santamaria-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/santamaria-2024_748.png" width="500">
 
 
 <br/>**Petroni L, Natucci L, Massolo A. An Ecologist-Friendly R Workflow for Expediting Species-Level Classification of Camera Trap Images. Ecology and Evolution. 2024 Dec;14(12):e70544.**
@@ -3225,14 +3225,14 @@ Propose an R workflow for using MDv5a boxes to train custom YOLOv8m.  Talks to P
 
 Code, model weights, and a Timelapse template are in the [supplementary material](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1002%2Fece3.70544&file=ece370544-sup-0001-DataS1.7z).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/petroni-2024.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/petroni-2024_1000.jpg" width="500">
 
 
 <br/>**Chalmers C, Fergus P, Wich S, Longmore SN, Walsh ND, Oliver L, Warrington J, Quinlan J, Appleby K. AI-Driven Real-Time Monitoring of Ground-Nesting Birds: A Case Study on Curlew Detection Using YOLOv10. arXiv preprint arXiv:2411.15263. 2024 Nov 22.**
 
 Train YOLOv10x to detect several species (with a focus curlews an their predators and other co-occurring species); host the trained model via Conservation AI and demonstrated an end-to-end deployment with GSM-connected cameras uploading images to the platform.  Report F1s in the 95% range.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/chalmers-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/chalmers-2024_925.jpg" width="500">
 
 
 <br/>**Picek L, Neumann L, Matas J. Animal Identification with Independent Foreground and Background Modeling. arXiv preprint arXiv:2408.12930. 2024 Aug 23.**
@@ -3253,7 +3253,7 @@ Train a keypoint detector (using ResNet-50) to find the top and bottom of a snow
 
 Code is [here](https://github.com/catherine-m-breen/snowpoles).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/breen-snow-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/breen-snow-2024_1000.jpg" width="500">
 
 
 <br/>**Gadot T, Istrate Ș, Kim H, Morris D, Beery S, Birch T, Ahumada J.  To crop or not to crop: Comparing whole-image and cropped classification on a large dataset of camera trap images. IET Computer Vision, Nov 2024.**
@@ -3277,7 +3277,7 @@ Main contributions:
 
 Describe the [MEWC](https://github.com/zaandahl/mewc) framework for training and running classifiers on MegaDetector crops.  Available classifiers include EfficientNet B0, V2S, V2M, and V2L.  Everything is packaged and run via Docker.  MEWC plays nicely with Camelot, by writing predictions to EXIF data, specifically by co-opting some metadata fields that are searchable in Camelot, but that no one really uses (photo-iso-setting, photo-exposure-value, and photo-fnumber-setting).  Clever!  Present a case study on \~5000 images from Tasmania.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/brook-mewc.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/brook-mewc_1000.jpg" width="500">
 
 
 <br/>**Goward SL. Using remote camera traps to monitor population demographics and community ecology of divii (Dall’s sheep): Part of a community-based monitoring program in the Northern Richardson Mountains, NT.  Doctoral dissertation, University of Victoria, 2024.**
@@ -3340,14 +3340,14 @@ They demonstrate high accuracy re: classifying images into ID/OOD.
 
 The WildCapture dataset is available ([here](https://github.com/lcultrera/WildCapture)).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cultrera_2023.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cultrera_2023_997.jpg" width="500">
 
 
 <br/>**Charlton G, Falzon G, Shepley A, Fleming PJ, Ballard G, Meek PD. The Sentinel Bait Station: an automated, intelligent design pest animal baiting system. Wildlife Research. 2023 Apr 17.**
 
 Describe a prototype camera trap with on-board AI, along with a nearby bait dispenser connected via a local wireless link.  On-board AI is MobileNet v1 on a Raspberry Pi, trained on FlickR and iNat data, plus some (non-public) camera trap data.  Bait station is designed to deploy "standard-sized manufactured dog baits"
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sentinel-bait-station.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sentinel-bait-station_497.jpg" width="500">
 
 
 <br/>**Dussert G, Chamaille-Jammes S, Dray S, Miele V. Beyond accuracy: score calibration in deep learning models for camera trap image sequences. bioRxiv. 2023:2023-11.**
@@ -3365,7 +3365,7 @@ Findings:
 
 Code and cropped images are available [here](https://zenodo.org/records/10014376), full images for one dataset (Portugal) are available [here](https://www.gbif.org/dataset/88228250-e465-494e-858e-3bc327de01d7) (the image links are actually public links into Agouti).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/dussert-2023-calibration.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/dussert-2023-calibration_1000.jpg" width="500">
 
 
 <br/>**Breen C, Vuyovich C, Odden J, Hall D, Prugh L. Evaluating MODIS snow products using an extensive wildlife camera network. Remote Sensing of Environment. 2023 Sep 1;295:113648.**
@@ -3374,7 +3374,7 @@ This is not exactly a machine learning paper, but it gets as close as you can ge
 
 Classify snow into five cover levels from 1181 camera traps in Norway and Sweden and compare to MODIS Snow Cover.  Manually labeled images in Timelapse with a snow score from zero to four, show good correlation with MODIS Snow Cover, nicely teeing up the problem of doing this automatically.  It's like the cliffhanger at the end of season 1.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/breen-snow.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/breen-snow_1000.jpg" width="500">
 
 
 <br/>**Procko M, Naidoo R, LeMay V, Burton AC. Human presence and infrastructure impact wildlife nocturnality differently across an assemblage of mammalian species. PLoS ONE 18(5): e0286131. 2023.**
@@ -3472,7 +3472,7 @@ Explore neural architecture search to generate edge-friendly architectures for c
 
 Publish additional bounding boxes for both datasets [here](https://github.com/wildlifeZhang/dataset_annotations/).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/jia-2023.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/jia-2023_1000.jpg" width="500">
 
 
 <br/>**Bassing SB, DeVivo M, Ganz TR, Kertson BN, Prugh LR, Roussin T, Satterfield L, Windell RM, Wirsing AJ, Gardner B. Are we telling the same story? Comparing inferences made from camera trap and telemetry data for wildlife monitoring. Ecological Applications. 2023 Jan;33(1):e2745.**
@@ -3511,7 +3511,7 @@ Present a new tool (Sherlock) for camera trap image processing; test it on \~241
 
 Use background subtraction, based on a rolling window of N images.  A background series must consist of consecutive day/night images (i.e., a background series can't span the transition from non-flash to flash images).  Generate bounding boxes by sampling random points on an image and comparing to background, and do a sort of floodfill from "disturbance" points (points that are different from the background) to find the extent of the animal.  Use the disturbance region to estimate a bounding box.  Do an analysis of human time saving, finding that Sherlock substantially reduces human tagging time.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/penn-2022.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/penn-2022_1000.jpg" width="500">
 
 
 <br/>**Simões F, Bouveyron C, Precioso F. Simões F, Bouveyron C, Precioso F. DeepWILD: Wildlife Identification, Localisation and estimation on camera trap videos using Deep learning. Ecological Informatics. 2023 Jul 1;75:102095.**
@@ -3521,7 +3521,7 @@ Use background subtraction, based on a rolling window of N images.  A background
 
 Test on videos from 35 camera traps in France, containing 31 species, from which they extract \~88k frames.  Used MDv4 with a 90% confidence threshold to generate boxes and assign labels for all the single-species images; for the 4% that were multi-species, they handled those manually.  Used those species-labeled boxes to fine-tune MDv4 (!!!).  This is the only time I've ever hear of <i>anyone</i> fine-tuning MDv4!  Props to them.  Used box counts for counting.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/simoes-2022.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/simoes-2022_1000.jpg" width="500">
 
 
 <br>**De Lorm T, Horswill C, Rabaiotti D, Ewers R, Groom R, Watermeyer J, Woodroffe R, Fund AW. Optimising the automated recognition of individual animals to support population monitoring. Ecology and Evolution. 2023 Jun 28.**
@@ -3591,7 +3591,7 @@ They asses the [DINO](https://github.com/IDEA-Research/DINO) object detection fr
 
 Breaking the fourth wall for a moment: I couldn't resist including their nice collection of LILA thumbnails...
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/he-2023-lila-thumb.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/he-2023-lila-thumb_1000.jpg" width="500">
 
 
 <br/>**Norman DL, Bischoff PH, Wearn OR, Ewers RM, Rowcliffe JM, Evans B, Sethi S, Chapman PM, Freeman R. Can CNN-based species classification generalise across variation in habitat within a camera trap survey?. Methods in Ecology and Evolution. 2023 Jan;14(1):242-51.**
@@ -3621,7 +3621,7 @@ Characterize scavenger behavior at carcass sites in the Peruvian Amazon, using a
 
 They aim to automate camera-trap-based bird surveys.  They train on \~33k images of 10 European bird species, from iNaturalist and some private camera deployments.  Annotated the images with Conservation AI, trained Faster-RCNN on ResNet-101 in TF.  Also present an implementation of a service running on the Conservation AI platform, with real-time cameras near bird feeders.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/chalmers-2023-birds.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/chalmers-2023-birds_1000.jpg" width="500">
 
 
 <br/>**Parsons SM. Out of the Frying Pan and Into the Fire: How Hunting Affects the Diel Activity Patterns of Ungulates in Lubrecht Experimental Forest.  University of Montana undergraduate thesis. 2023.**
@@ -3651,14 +3651,14 @@ For one of the two sites, they classified \~5k images with Wildlife Insights.  T
 
 Combine three data streams - body part segmentation / pose analysis, RGB video, and optical flow - to analyze ape behavior from video.  Classify behaviors like sitting, walking, standing, etc.  Data is 500 annotated videos from Africa, with per-frame body part annotations and behavioral labels.  Each of the three streams is fed into a ResNet-50 backbone, and the final output vectors from all three models are combined into the final behavioral classifier.  Data are not publicly available, but metadata [here](http://people.cs.bris.ac.uk/~burghard/mpi2019.txt) suggests contacting the data owner, who may make the data available by request.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/brookes-2023.png" width="400">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/brookes-2023_800.jpg" width="400">
 
 
 <br/>**Fergus P, Chalmers C, Longmore S, Wich S, Warmenhove C, Swart J, Ngongwane T, Burger A, Ledgard J, Meijaard E. Empowering Wildlife Guardians: An Equitable Digital Stewardship and Reward System for Biodiversity Conservation using Deep Learning and 3/4G Camera Traps. Remote Sens. 2023, 15(11).**
 
 Explore the use of an automated, connected camera trap system to pay guardians/stewards for wildlife observations.  Used Conservation AI to annotate data, and used the TFODAPI to train a new Faster-RCNN with a ResNet-101 backbone.  Cameras are 3/4G-connected.  Demonstrate that the system is robust in the field for several months.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/fergus-2023.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/fergus-2023_1000.jpg" width="500">
 
 
 <br/>**Maile RE, Duggan MT, Mousseau TA. The successes and pitfalls: Deep-learning effectiveness in a Chernobyl field camera trap application. Ecology and Evolution. 2023 Sep;13(9):e10454.**
@@ -3670,7 +3670,7 @@ Train a custom detector for 16 species, try to assess environmental factors that
 
 Case study on a deployment of [TrailGuard AI](https://www.nightjar.tech/) in India.  Supplementary material has some description of the AI components, but not a lot; they mention that [CVEDIA](https://www.cvedia.com/) did the training, and that synthetic 3D models are used for training.  They also indicate that after the edge model detects and transmits an event of interest, a trained YOLOv5 is used in the cloud.  Edge inference runs on an Intel Myriad X.  Primary transmission is cellular, though the device supports a long-range radio.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/trailguard.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/trailguard_1000.jpg" width="500">
 
 
 <br/>**Mitterwallner V, Peters A, Edelhoff H, Mathes G, Nguyen H, Peters W, Heurich M, Steinbauer MJ. Automated visitor and wildlife monitoring with camera traps and machine learning. Remote Sensing in Ecology and Conservation. 2024 Apr;10(2):236-47.**
@@ -3679,9 +3679,9 @@ Case study on a deployment of [TrailGuard AI](https://www.nightjar.tech/) in Ind
 
 Evaluate MDv4.1 in a mostly-automated context for counting humans, vehicles, and animals in park trails in Germany.  Evaluated on 352,426 images (229k humans/vehicles, 114k animals).  Tagged with xnviewmp and Trapper.  Generally report results at a 95% confidence threshold, which is really high for most applications, but they are optimizing for counting accuracy, not for recall, so, it's reasonable.  On a relatively balanced dataset, found 96% accuracy for animals, 94% accuracy for people, and 99% accuracy for vehicles.  Found accuracy \~3% lower at night for animals @ the 95% confidence threshold.  Find that daily counts from MDv4.1 correlate well with manual counts (see below).  Really nice figure highlighting what a multi-stage workflow might look like (also see below).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rse2367-fig-0005-m.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rse2367-fig-0005-m_1000.jpg" width="500">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rse2367-fig-0007-m.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rse2367-fig-0007-m_1000.jpg" width="500">
 
 
 <br/>**Henrich M, Burgueño M, Hoyer J, Haucke T, Steinhage V, Kühl HS, Heurich M. A semi-automated camera trap distance sampling approach for population density estimation. Remote Sensing in Ecology and Conservation. 2023.**
@@ -3694,9 +3694,9 @@ Re: MDv4 accuracy: "The percentage of animals not detected by MegaDetector varie
 
 Generally pretty bullish on automating depth measurement: "Our study demonstrates that distance estimates obtained with a deep-learning approach based on standard monocular photos can provide reliable population density estimates, assuming both a small number of missed animals not accounted for by the detection probability and unbiased reference depth images. Potential errors can be minimized by compliance with CT placement guidelines as well as analytical approaches. The method is an important step in the establishment of a largely automated pipeline for the analysis of CT data aimed at the estimation of population densities, which includes the detection of animals in the images, species classification and distance estimation."  Estimate a \~13x reduction in data processing time for workflows where distance sampling is necessary.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rse2362-fig-0002-m.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rse2362-fig-0002-m_1000.jpg" width="500">
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rse2362-fig-0005-m.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rse2362-fig-0005-m_1000.jpg" width="500">
 
 
 <br/>**van Lunteren P. AddaxAI (formerly EcoAssist): A no-code platform to train and deploy custom YOLOv5 object detection models. Journal of Open Source Software. 2023 Aug 4;8(88):5581.**
@@ -3705,7 +3705,7 @@ Generally pretty bullish on automating depth measurement: "Our study demonstrate
 
 Describes the main components of [AddaxAI](https://github.com/PetervanLunteren/AddaxAI).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/addaxai.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/addaxai_1000.png" width="500">
 
 
 <br/>**Lonsinger RC, Dart MM, Larsen RT, Knight RN. Efficacy of machine learning image classification for automated occupancy-based monitoring. Remote Sensing in Ecology and Conservation. 2023.**
@@ -3728,11 +3728,11 @@ Trained YOLOv5 to recognize insects in a dataset of \~30k images, with \~93% pre
 
 Camera trap setup looks like this:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/journal.pstr.0000051.g001.PNG" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/journal.pstr.0000051.g001_1000.jpg" width="500">
 
 ...such that objects of interest look like this:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/journal.pstr.0000051.g002.PNG" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/journal.pstr.0000051.g002_1000.jpg" width="500">
 
 Annotations were collected on Zooniverse ([PollinatorWatch](https://www.zooniverse.org/projects/tokehoye/pollinatorwatch)).  Data is available [here](https://doi.org/10.5281/zenodo.7395751).
 
@@ -3745,7 +3745,7 @@ Code is [here](https://github.com/GabiK-bat/BatNet).
 
 Gestalt of the images:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/4Myotis_daubentonii.JPG" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/4Myotis_daubentonii_1000.jpg" width="500">
 
 
 <br/>**Xie P, Gao R, Lu W, Shen L. Weakly supervised bounding-box generation for camera-trap image based animal detection. IET Computer Vision. 2025 Jan;19(1):e12332.**
@@ -3763,7 +3763,7 @@ Formulate species classification as a multimodal graph prediction problem, where
 
 Code is [here](https://github.com/OSU-NLP-Group/COSMO).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cosmo.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cosmo_1000.jpg" width="500">
 
 
 <br/>**Gabeff V, Russwurm M, Tuia D, Mathis A. WildCLIP: Scene and animal attribute retrieval from camera trap data with domain-adapted vision-language models. bioRxiv. 2023:2023-12.**
@@ -3775,7 +3775,7 @@ Fine-tune [CLIP](https://openai.com/research/clip) on camera trap images.  The t
 
 Code is [here](https://github.com/amathislab/wildclip).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildclip.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildclip_1000.png" width="500">
 
 
 <br/>**de la Rosa D, Rivera AJ, del Jesus MJ, Charte F. PARDINUS: Weakly supervised discarding of photo-trapping empty images based on autoencoders. arXiv preprint arXiv:2312.14812. 2023 Dec 22.**
@@ -3795,7 +3795,7 @@ Operate on cropped snow leopards, using a custom YOLOv2, and do background subtr
 
 Code for the PIE piece is [here](https://github.com/WildMeOrg/wbia-plugin-pie-v2).  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/bohnett-2023.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/bohnett-2023_1000.jpg" width="500">
 
 
 <br/>**Schneider D, Lindner K, Vogelbacher M, Bellafkir H, Mühling M, Farwig N, Freisleben B. Recognizing European mammals and birds in camera trap images using convolutional neural networks. In 3rd International Workshop on Camera Traps, AI, and Ecology 2023.**
@@ -3809,7 +3809,7 @@ Code is [here](https://github.com/umr-ds/Marburg-Camera-Traps).
 
 Data and models are [here](https://data.uni-marburg.de/handle/dataumr/246).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/schneider-2023.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/schneider-2023_813.jpg" width="500">
 
 
 <br/>**Fabian Z, Miao Z, Li C, Zhang Y, Liu Z, Hernández A, Montes-Rojas A, Escucha R, Siabatto L, Link A, Arbeláez P. Multimodal Foundation Models for Zero-shot Animal Species Recognition in Camera Trap Images. arXiv preprint arXiv:2311.01064. 2023 Nov 2.**
@@ -3837,7 +3837,7 @@ Find that the DINO-based approach outperforms all the other approaches, even wit
 
 Propose and evaluate a pipeline ("MegaCutie") for segmenting and tracking animals from camera trap videos, using MD, SAM, and [Cutie](https://github.com/hkchengrex/Cutie).  Evaluate on data from the [PanAF](https://link.springer.com/article/10.1007/s11263-024-02003-z) dataset.  Overall SAM works well in this context; they report a Mask IoU > 0.85.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wang-2023-segmentation.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wang-2023-segmentation_986.jpg" width="500">
 
 
 #### <i>Papers from 2022</i>
@@ -3876,7 +3876,7 @@ They're assessing the relationship between weather, grazing, and grassland healt
 
 Results show "...precipitation driving mainly early-season and in some cases mid-season flushing, temperature driving end-of-season senescence, and grazing influencing mid-season declines", but different grass species show different effect magnitudes.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/muthoka-2022.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/muthoka-2022_1000.jpg" width="500">
 
 
 <br/>**Böhner H, Kleiven EF, Ims RA, Soininen EM. A semi-automatic workflow to process images from small mammal camera traps. Ecological Informatics. 2023 Jun 5:102150.**
@@ -3898,7 +3898,7 @@ Code is [here](https://github.com/hannaboe/camera_trap_workflow).  Training imag
 
 (Technically I summarized a biorxiv pre-print of this paper.)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/bohner-2022.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/bohner-2022_627.jpg" width="500">
 
 
 <br/>**Anderson AK. Glacier’s Wildlife: A Noninvasive Investigation of a Canada Lynx Population and Wildlife Spatiotemporal Response to Recreation in a Popular National Park. MSc thesis, Washington State University; 2022.**
@@ -3944,7 +3944,7 @@ Presents a pipeline for individual zebra ID that combines detection (with MDv4),
 
 Not directly related to camera traps, but so close that it seemed relevant to include here (uses LILA camera trap data and MDv4).  Code is [here](https://github.com/Lm0079/grevys-zebra-individual-identification).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/stennett-2022.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/stennett-2022_763.jpg" width="500">
 
 
 <br/>**Wang Y, Zhang Y, Feng Y, Shang Y. Deep Learning Methods for Animal Counting in Camera Trap Images. In 2022 IEEE 34th International Conference on Tools with Artificial Intelligence (ICTAI) 2022 Oct 31 (pp. 939-943). IEEE.**
@@ -3967,7 +3967,7 @@ The second method is an ensemble with a few different tricks:
 * They train a bespoke, dataset-specific binary classifier to eliminate additional false positives
 * They're actually trying to acount animals in *sequences*, so they use some time heuristics to determine whether unique groups of animals have moved through the frame, in which case they add those numbers
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wang-2022.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wang-2022_937.png" width="500">
 
 
 <br/>**Cabon V, Bùi M, Kühne H, Seitz B, Kowarik I, von Der Lippe M, Buchholz S. Endangered animals and plants are positively or neutrally related to wild boar (Sus scrofa) soil disturbance in urban grasslands. Scientific reports. 2022 Oct 5;12(1):1-0.**
@@ -3997,7 +3997,7 @@ Used what I believe was MDv3 with a 70% confidence threshold to process images i
 
 They look at the fundamental limits in object size that are detectable by humans and by MDv4, finding that human review can detect objects an order of magnitude smaller than MegaDetector, which in turn can detect objects an order of magnitude smaller than a camera trap's PIR sensor.  They are studying caribou in tundra areas that appear as tiny moving specks on the horizon.  IMO this figure is fantastic and summarizes the paper very nicely:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/leorna-2022-figure.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/leorna-2022-figure_1000.jpg" width="500">
 
 Those caribou are really small!
 
@@ -4018,7 +4018,7 @@ They trained  EfficientDet to find animals of interest, then fed the detections 
 
 Code is available [here](https://github.com/hiltonml/camera_trap_tools).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/hilton-tortoise.png">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/hilton-tortoise_576.jpg" width="500">
 
 
 <br/>**Tabak MA, Falbel D, Hamzeh T, Brook RK, Goolsby JA, Zoromski LD, Boughton RK, Snow NP, VerCauteren KC, Miller RS. CameraTrapDetectoR: Automatically detect, classify, and count animals in camera trap images using artificial intelligence. bioRxiv. 2022 Jan 1.**
@@ -4030,7 +4030,7 @@ Describes the release of a family of PyTorch Faster R-CNN models - each categori
 
 Used primarily NACTI data, with MegaDetector (probably v4) as an oracle, then augmented the dataset with manual annotations on some species from other datasets.  Total is 168 North American species.  Train/val split is ambiguous (re: whether splitting is random or by location).  Trained Faster R-CNN with a ResNet-50 backbone @ 408 x 307.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cameratrapdetector.jpg" width="250">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cameratrapdetector_500.jpg" width="250">
 
 
 <br/>**Jia L, Tian Y, Zhang J. Domain-Aware Neural Architecture Search for Classifying Animals in Camera Trap Images. Animals. 2022 Feb 11;12(4):437.**
@@ -4039,7 +4039,7 @@ Used primarily NACTI data, with MegaDetector (probably v4) as an oracle, then au
 
 Used an LSTM to perform neural architecture search over candidate classification networks for camera trap images, targeting Jetson-friendly lightweight architectures.  Evaluated on Missouri Camera Traps and a subset of NACTI.  Splitting within each dataset was random, i.e. not by location.  Comparisons were primarily to other architecture search methods, not to other classification architectures.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/animals-12-00437-g001.png" width="250">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/animals-12-00437-g001_500.jpg" width="250">
 
 
 <br/>**Cunha F, dos Santos EM, Colonna JG. Bag of tricks for long-tail visual recognition of animal species in camera-trap images. Ecological Informatics. 2023 Sep 1;76:102060.**
@@ -4067,7 +4067,7 @@ Also experimented with using MegaDetector v4 to crop prior to classification.  F
 
 Evaluate MegaDetector v4 on images of people and animals from recreational areas in Canada, find 99% precision @ 95% recall for humans, 95% precision @ 92% recall for animals, and estimated an overall reduction of 8.4x in the manual processing time for this dataset.  Also introduce their [open-source tool for blurring humans](https://github.com/WildCoLab/WildCo_Face_Blur) using MD results.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/1-s2.0-S2351989422001068-gr1_lrg.jpg" width="250">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/1-s2.0-S2351989422001068-gr1_lrg_500.jpg" width="250">
 
 
 <br/>**Stančić A, Vyroubal V, Slijepčević V. Classification Efficiency of Pre-Trained Deep CNN Models on Camera Trap Images. Journal of Imaging. 2022 Jan 20;8(2):20.**
@@ -4100,7 +4100,7 @@ Training data was a combination of \~10k annotations from the target domain (Lat
 
 Train YOLOv3 to identify vultures with wing tags (1379 positive, 817 negative in their training set) in camera trap images from Namibia.  Found 95.1% precision @ 78.1% recall.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ibi13099-fig-0001-m.jpg" width="250">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ibi13099-fig-0001-m_500.jpg" width="250">
 
 
 <br/>**Haucke T, Kühl HS, Hoyer J, Steinhage V. Overcoming the distance estimation bottleneck in estimating animal abundance with camera traps. Ecological Informatics. 2022 May 1;68:101536.**
@@ -4121,7 +4121,7 @@ Johanns P, Haucke T, Steinhage V. Automated distance estimation for wildlife cam
 
 ...with [code](https://github.com/PJ-cs/DistanceEstimationTracking).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/distance-estimation-animal-abundance-figure1.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/distance-estimation-animal-abundance-figure1_1000.png" width="500">
 
 
 <br/>**Nouzille CM. Mammal recolonization and recovery following the Woolsey Fire. University of California, Los Angeles, MSc thesis. 2022.**
@@ -4184,7 +4184,7 @@ Repeat the same set of steps for the gorilla datasets, using the same overall ar
 
 Just a conference poster introducing AI for animal detection to a new audience, but I'm shamelessly including it here because I want to show the great grid of difficult MD hits:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/vidondoa-2022.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/vidondoa-2022_1000.jpg" width="500">
 
 
 <br/>**Boyce P. Feral Horse Ecology in the Rocky Mountain Foothills of Alberta, Canada (Doctoral dissertation, University of Saskatchewan). 2022.**
@@ -4204,7 +4204,7 @@ Classified \~250k images manually in Timelapse, processed another \~750k with Me
 
 Not a paper about camera traps per se, rather about using data augmentation to make models more robust to significant distribution shifts.  iWildCam data is one of the datasets they use.  The augmentation they evaluate for iWildCam data is a copy-and-paste augmentation that segments animals and pastes them onto other cameras that have observed that species at least once.  Segmentation masks are generated by passing images through MegaDetector, then passing MD crops through DeepMAC.  Demonstrate a significant performance boost using this augmentation trick.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/gao-2022.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/gao-2022_1000.jpg" width="500">
 
 
 <br/>**Corva DM, Semianiw NI, Eichholtzer AC, Adams SD, Mahmud MP, Gaur K, Pestell AJ, Driscoll DA, Kouzani AZ. A Smart Camera Trap for Detection of Endotherms and Ectotherms. Sensors. 2022 May 28;22(11):4094.**
@@ -4239,7 +4239,7 @@ Propose the use of video analysis to trigger image capture, instead of PIR (assu
 
 Project home page is [here](https://dynaikon.com/trap/).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/1-s2.0-S1574954122001066-gr4_lrg.jpg" width="300">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/1-s2.0-S1574954122001066-gr4_lrg_600.jpg" width="300">
 
 
 <br/>**Gupta A, Chang T, Walker J, Letcher B.  Towards Continuous Streamflow Monitoring with Time-Lapse Cameras and Deep Learning.  Proceedings of ACM COMPASS 2022.**
@@ -4324,7 +4324,7 @@ Evaluate on Caltech Camera Traps, Island Conservation Camera Traps, Snapshot Ser
 
 Code is available on [GitHub](https://github.com/omipan/camera_traps_self_supervised/).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/pantazis-2021.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/pantazis-2021_1000.jpg" width="500">
 
 
 <br/>**Norouzzadeh MS, Morris D, Beery S, Joshi N, Jojic N, Clune J. A deep active learning system for species identification and counting in camera trap images. Methods in Ecology and Evolution. 2021 Jan;12(1):150-61.**
@@ -4336,7 +4336,7 @@ Take an active learning approach to adapting species classification models to ne
 
 (Disclosure: I'm an author on this paper.)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/arashactivelearning.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/arashactivelearning_1000.jpg" width="500">
 
 
 <br/>**Staab J, Udas E, Mayer M, Taubenböck H, Job H. Comparing established visitor monitoring approaches with triggered trail camera images and machine learning based computer vision. Journal of Outdoor Recreation and Tourism. 2021 Sep 1;35:100387.**
@@ -4347,7 +4347,7 @@ Find that the pressure sensor correlates well with human observation.  Find high
 
 Highlight some of the challenges of using cameras that aren't related to AI: ethical issues, but also theft ("all cameras were stolen before the end of our monitoring phase").
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/staab-2021.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/staab-2021_1000.jpg" width="500">
 
 
 <br/>**Örn F. Computer Vision for Camera Trap Footage: Comparing classification with object detection.  Uppsala University, independent thesis.  June 2021.**
@@ -4377,7 +4377,7 @@ Train a model primarily to find nilgai in a dataset from Texas (2.5M images, whi
 
 Compare classifiers (MobileNetV2-224, MobileNetV2-320, EfficientNet-B0, and EfficientNet-B3) and detectors (SSDLite+MNetV2, EfficientDet-D0) for blank elimination; find that for comparable training volumes, detectors substantially outperform classifiers even after controlling for latency.  However, when the cost of annotation is taken into account, classifiers approach detector performance at much lower latency.  Assessed latency on a Raspberry Pi, compared performance on Snapshot Serengeti and Caltech Camera Traps.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cunha-2021.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/cunha-2021_1000.jpg" width="500">
 
 
 <br/>**Choiński M, Rogowski M, Tynecki P, Kuijper DP, Churski M, Bubnicki JW. A first step towards automated species recognition from camera trap images of mammals using AI in a European temperate forest. In International Conference on Computer Information Systems and Industrial Management 2021 Sep 24 (pp. 299-310). Springer, Cham.**
@@ -4456,7 +4456,7 @@ Modify a Bushnell camera to include a LoRa radio and a WiFi SD card, so it can c
 
 Ran a field test in Africa for about 2.5 camera-months, spread over five sites.  571 of 814 alerts were sent successfully, with a median latency of 7.35 minutes.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/whytock-2021.jpg" width="400">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/whytock-2021_800.jpg" width="400">
 
 
 #### <i>Papers from 2020</i>
@@ -4478,7 +4478,7 @@ But the paper isn't about species classification; that was all just to get netwo
 
 Not a methods paper, rather a high-level description of the WI platform, so a bit of an outlier on this list.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildlife-insights-paper-thumb.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildlife-insights-paper-thumb_1000.jpg" width="500">
 
 
 <br/>**Greenberg S. Automated Image Recognition for Wildlife Camera Traps: Making it Work for You. Technical Report, University of Calgary. 2020 Jan 12.**
@@ -4505,7 +4505,7 @@ Evaluated the pretrained [Faster-RCNN on InceptionResNetv2 from TF Hub](https://
 
 If this result holds for larger datasets, that's amazing!
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/schonfeld-2020.webp" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/schonfeld-2020_1000.jpg" width="500">
 
 
 <br/>**Egna N, O'Connor D, Stacy-Dawes J, Tobler MW, Pilfold N, Neilson K, Simmons B, Davis EO, Bowler M, Fennessy J, Glikman JA, Larpei L, Lekalgitele J, Lekupanai R, Lekushan J, Lemingani L, Lemirigishan J, Lenaipa D, Lenyakopiro J, Lesipiti RL, Lororua M, Muneza A, Rabhayo S, Ranah SMO, Ruppert K, Owen M. Camera settings and biome influence the accuracy of citizen science approaches to camera trap image classification. Ecology and evolution. 2020 Nov;10(21):11954-65.**
@@ -4544,7 +4544,7 @@ Find that sequence models outperform baseline significantly, with the "throw eve
 
 (Disclosure: I'm an author on this paper.)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/shashidhara-2020.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/shashidhara-2020_947.jpg" width="500">
 
 
 <br/>**Beery S, Wu G, Rathod V, Votel R, Huang J. Context r-cnn: Long term temporal context for per-camera object detection. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition 2020 (pp. 13075-13085).**
@@ -4570,7 +4570,7 @@ Propose the use of synthetic data (rendered from 3D animal models) to bolster tr
 
 (Disclosure: I'm an author on this paper.)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/beery-simulation-2020.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/beery-simulation-2020_1000.jpg" width="500">
 
 
 <br/>**Shahinfar S, Meek P, Falzon G. “How many images do I need?” Understanding how sample size per class affects deep learning model performance metrics for balanced designs in autonomous wildlife monitoring. Ecological Informatics. 2020 Mar 19:101085.**
@@ -4593,7 +4593,7 @@ Also look at how performance varies across classes, highlight the impact of clas
 
 Ecologist-facing overview of terminology, opportunities, challenges, tools, and hype in the space of AI for camera traps.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/greenberg_recognition_2020.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/greenberg_recognition_2020_1000.jpg" width="500">
 
 
 <br/>**Wei W, Luo G, Ran J, Li J. Zilong: A tool to identify empty images in camera-trap data. Ecological Informatics. 2020 Jan 1;55:101021.**
@@ -4611,7 +4611,7 @@ Present a non-ML technique that uses edge detection and frame-to-frame differenc
 
 Present a thick-client tool ("ClassifyMe") that allows a menu of Yolov2-based models.  Five models are provided out of the gate, trained primarily on open data sets (Snapshot Serengeti, Caltech Camera Traps, Snapshot Wisconsin).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/classifyme.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/classifyme_699.jpg" width="500">
 
 
 #### <i>Papers from 2019 and earlier</i>
@@ -4624,7 +4624,7 @@ Not exactly ML, but kudos to them for doing this in 2019.
 
 Code is [here](https://github.com/edevost/foxmask).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/devost-2019.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/devost-2019_784.jpg" width="500">
 
 
 <br/>**Janzen M, Ritter A, Walker PD, Visscher DR. EventFinder: a program for screening remotely captured images. Environmental monitoring and assessment. 2019 Jun;191(6):1-0.**
@@ -4635,7 +4635,7 @@ Describe a thick-client tool (EventFinder) for eliminating empty images, using b
 
 Software available [here](http://cs.kingsu.ca/~mjanzen/CameraTrapSoftware.html).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/eventfinder.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/eventfinder_1000.jpg" width="500">
 
 
 <br/>**Yousif H, Yuan J, Kays R, He Z. Animal Scanner: Software for classifying humans, animals, and empty frames in camera trap images. Ecology and evolution. 2019 Feb;9(4):1578-89..**
@@ -4656,7 +4656,7 @@ Code released as a GUI (Windows and Linux versions) and a command-line tool (not
 
 Data available on LILA as [Missouri Camera Traps](http://lila.science/datasets/missouri-camera-traps).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ece34747-fig-0004-m.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ece34747-fig-0004-m_1000.jpg" width="500">
 
 
 <br/>**Tabak MA, Norouzzadeh MS, Wolfson DW, Sweeney SJ, VerCauteren KC, Snow NP, Halseth JM, Di Salvo PA, Lewis JS, White MD, Teton B. Machine learning to classify animal species in camera trap images: Applications in ecology. Methods in Ecology and Evolution. 2019 Apr;10(4):585-90.**
@@ -4685,7 +4685,7 @@ Train a custom CNN for African wildlife, achieve 87.5% accuracy on a dataset of 
 
 Focus on foreground/background segmentation; compare both preprocessing techniques (e.g. histogram equalization) and foreground/background decomposition techniques (primarily focusing on multi-layer robust PCA).  Use a dataset of ~1000 images, report f-measures (I believe at the <i>pixel</i> level) in the neighborhood of 0.75, but the train/val split is unclear.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/heriberto_2017.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/heriberto_2017_1000.jpg" width="500">
 
 
 <br/>**Schneider S, Taylor GW, Linquist S, Kremer SC. Past, present and future approaches using computer vision for animal re-identification from camera trap data. Methods in Ecology and Evolution. 2019 Apr;10(4):461-70.**
@@ -4694,7 +4694,7 @@ Focus on foreground/background segmentation; compare both preprocessing techniqu
 
 Excellent literature review (not a technical paper) on what species people have done automated individual ID for (not for camera traps), with an eye toward eventually supporting camera traps. Includes this awesome figure, and an equally-awesome table that goes with it:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image23.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image23_1000.jpg" width="500">
 
 
 <br/>**Glover-Kapfer P, Soto-Navarro CA, Wearn OR. Camera-trapping version 3.0: current constraints and future priorities for development. Remote Sensing in Ecology and Conservation. 2019 Sep;5(3):209-23.**
@@ -4732,7 +4732,7 @@ Code and models available [here](https://conservancy.umn.edu/handle/11299/199818
 
 Data available as thumbnails (330x330) [here](https://conservancy.umn.edu/handle/11299/199819).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/mee313099-fig-0002-m.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/mee313099-fig-0002-m_1000.jpg" width="500">
 
 
 <br/>**Norouzzadeh MS, Nguyen A, Kosmala M, Swanson A, Palmer MS, Packer C, Clune J. Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning. Proceedings of the National Academy of Sciences. 2018 Jun 19;115(25):E5716-25.**
@@ -4747,7 +4747,7 @@ Cross-validation was by sequence, not by location.  Results should be interprete
 
 (Tagging as "LILA", though this is a gray area, since this paper predates LILA and was critical to the creation of LILA.)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/pnas.1719367115fig01.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/pnas.1719367115fig01_793.jpg" width="500">
 
 
 <br/>**Loos A, Weigel C, Koehler M. Towards automatic detection of animals in camera-trap images. In 2018 26th European Signal Processing Conference (EUSIPCO) 2018 Sep 3 (pp. 1805-1809). IEEE.**
@@ -4875,7 +4875,7 @@ Train a classify the level of moth damage in UAV images, using a [private datase
 
 Propose an iterative process for co-training a student-teacher network pair for detecting apes in video.  Primarily leverage the PanAF dataset, but also evaluate on out of domain datasets: Boxes on Bees, Snapshot Serengeti, COCO, and PASCAL-VOC.  Compare their method to MDv5 on Snapshot Serengeti, though they note that it's not apples-to-apples, since their method is specifically about bootstrapping from relatively small datasets.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/yang-apes-2024.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/yang-apes-2024_1000.jpg" width="500">
 
 
 <br/>**Le VA, Reddy V, Chen Z, Li M, Tang X, Ortiz A, Nsutezo SF, Robinson C. Mask Conditional Synthetic Satellite Imagery. arXiv preprint arXiv:2302.04305. 2023 Feb 8.**
@@ -4884,7 +4884,7 @@ Propose an iterative process for co-training a student-teacher network pair for 
 
 Evaluate the use of synthetic segmentation labels to train an overhead image segmenter, using [Chesapeake Land Cover](https://lila.science/datasets/chesapeakelandcover).  Find that a model trained on their synthetic data performs similarly to a model trained on real data.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/le-2024-lcm.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/le-2024-lcm_1000.jpg" width="500">
 
 
 <br/>**Rolf E, Malkin N, Graikos A, Jojic A, Robinson C, Jojic N. Resolving label uncertainty with implicit posterior models. arXiv preprint arXiv:2202.14000. 2022 Feb 28.**
@@ -4895,7 +4895,7 @@ Propose a method for training models (particularly segmenters, but they also exp
 
 Code is [here](https://github.com/estherrolf/implicit-posterior).
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rolf-2022-uncertainty.png" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/rolf-2022-uncertainty_863.jpg" width="500">
 
 
 <br/>**Bondi E, Koster R, Sheahan H, Chadwick M, Bachrach Y, Cemgil T, Paquet U, Dvijotham K. Role of human-AI interaction in selective prediction. In Proceedings of the AAAI Conference on Artificial Intelligence 2022 Jun 28 (Vol. 36, No. 5, pp. 5286-5294).**
