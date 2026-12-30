@@ -4998,6 +4998,10 @@ Look at the relationship between behavior and predation fear in primates, primar
 
 ##### Technical methods papers
 
+* Tabak M. Which camera-trap images to review? Estimating occupancy from a small part of a survey. EcoEvoArxiv, 2026.
+
+* Kim JY, Woo H, Kim TS, Jang GS, Choi J, Lee Y. A regional deep learning baseline for camera-trap wildlife detection in South Korean forests. Ecological Informatics. 2026 Nov 12:104148.
+
 * Chen H, Qiu F, Kulsum U, Zhang C, Bohnett E, Lyu H, Tian S, Lamichhane BR, Stow D, Lewison R, An L. Deep learning-based monitoring and spatiotemporal analysis of wildlife and human activities using camera trap imagery. European Journal of Wildlife Research. 2026 Oct;72(5):122.
 
 * Hu X, Lyu J, Liu J, Liu Y, Zuffi S, An L, Goetz S. SAM 3D Animal: Promptable Animal 3D Reconstruction from Images in the Wild. arXiv preprint arXiv:2605.07604. 2026 May 8.
