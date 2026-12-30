@@ -1422,13 +1422,13 @@ Processed images through MD, reviewed in Timelapse.  Used a confidence threshold
 ![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
 ![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
 
-"We used motion-triggered camera traps to monitor predator presence and behavior at a Leach’s Storm-Petrel colony on Country Island, Nova Scotia, Canada over two full breeding seasons (2023 and 2024)."
+"We used motion-triggered camera traps to monitor predator presence and behavior at a Leach’s Storm-Petrel colony on Country Island, Nova Scotia, Canada over two full breeding seasons (2023 and 2024)."  The goal was to assess whether camera traps could adequately capture relevant ecological phenomena in an area that has been historically inaccessible in the winter.  Found that "camera traps can effectively quantify predator communities, detect interannual and seasonal patterns in activity, and identify spatial hotspots of predation pressure at remote seabird colonies."
 
-"Cameras deployed across three wooded regions of the colony captured > 120,000 images...".
+Captured ~120k images, processed 2023 images in Camelot, and 2024 images in WildTrax.
 
-"...camera traps can effectively quantify predator communities, detect interannual and seasonal patterns in activity, and identify spatial hotspots of predation pressure at remote seabird colonies."
+Report a false trigger rate (for the cameras, not AI) of 31%.  Used MDv5 through WildTrax.  They report moderate benefit from AI: "While MegaDetector often misidentified frames containing petrels as empty due to the birds’ small size, it was relatively straightforward to verify all images flagged as empty before continuing to annotate the remaining images."  Confidence threshold unspecified re: "flagged as empty".  
 
-Report a false trigger rate (for the cameras, not AI) of 31%.  Used MDv5 through WildTrax.  They report moderate benefit from AI: "While MegaDetector often misidentified frames containing petrels as empty due to the birds’ small size, it was relatively straightforward to verify all images flagged as empty before continuing to annotate the remaining images."  Confidence threshold unspecified re: "flagged as empty".
+Breaking the fourth wall: overall this sounds like an AI fail to me, but I like their optimism.
 
 
 <br/>**Penno ZP, Bates AE, Dudas SE. Wildlife use of temperate intertidal habitats across tidal and diel gradients. Estuarine, Coastal and Shelf Science. 2026 May 21:109998.**
@@ -1676,6 +1676,182 @@ Find that:
 
 * Ecological metrics are pretty robust to architecture changes and label noise.
 * ML accuracy metrics correlate well with species richness accuracy, less so with occupancy accuracy.
+
+
+<br>/**Appel CL, Lesmeister DB, Chibwana A, Davis RJ, Kamoto S, Kerkering J, Ngosi M, Robertson D, Yackulic CB, Levi T. Spatial ecology and recovery patterns of a translocated mammal community in southern Africa. Biological Conservation. 2026 Dec 1;324:112154.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+
+Evaluate spatial ecology and post-translocation recovery of nine herbivore species in Nkhotakota Wildlife Reserve in Malawi, by building occupancy models using camera trap data.  The species that had been translocated into the reserve were waterbuck, elephant, sable, warthog, buffalo, impala, greater kudu, eland, and zebra.  Translocations took place between 2016 and 2022.
+
+Deployed cameras starting in 2018; collected 6.8M images from 200 cameras.  Images collected before 2020.09 were manually labeled in digiKam or Njobvu-AI.  Images after 2020.09 were labeled in Njobvu-AI, accelerated with  Njobvu-AI's custom YOLOv4 model.
+
+Findings: "...[we found] uneven recovery ... Buffalo and elephant showed the strongest evidence of establishment with expansion and these species recolonized much of the reserve ... Eland, kudu, zebra, and impala showed positive trends in both north and south, but with weaker or more uneven support, indicating possible establishment and early expansion. Trends for sable were most consistent with establishment without expansion, while warthog and waterbuck showed negative trends in both regions, although support for waterbuck declines was weak. We observed no clear relationship between initial release numbers and recovery outcomes by species."
+
+
+<br/>**Burgstahler K, Shipley L, Stift A, Woodley S, Thornton D. Effects of wildfire on the distribution of mammals and birds in a working shrub-steppe landscape. Ecosphere. 2026 Sep;17(9):e70759.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+* "...we examined how fire and vegetation characteristics of sagebrush patches influence the distribution of sagebrush-dependent mammals and birds across the Columbia Basin."
+* "...we surveyed 155 burned and unburned sagebrush sites using a combination of camera traps, avian point count surveys."
+* "We failed to detect some of the most threatened sagebrush-dependent species during our surveys, suggesting widespread population loss and limited ranges of this subset of species that are not necessarily due to fire alone."
+* "For the remaining species, ... we found sagebrush-obligate passerines and several other species at higher abundances in unburned sites. Within burned patches, fire age, annual grass cover, and forb cover were associated with site use and abundance, and responses to fire and vegetative characteristics varied among taxa and their degree of specialization."
+* "Annual grass cover had a largely negative effect on this community, suggesting that invasive Bromus tectorum not only affects the fire regime but also does not support sagebrush-steppe wildlife. In general, shrub-dependent species responded positively to increasing vegetative structure and cover."
+
+Surveyed 93 burned and 63 unburned sites.  Used MD (version unspecified, but I'm 99.9999% sure it was MDv5a from external context) to eliminate blank/human images.
+
+
+<br/>**Alting BF, Pitcher BJ, Campbell-Ward ML, Jordan NR. Observations of Inter-Pack Conflict and Pack Instability in Contiguous Dingo Packs. Ecology and Evolution. 2026 Sep;16(9):e74376.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+"Using a combination of direct sightings, camera trap data, and GPS collar data, we report on dingo behaviour in two neighbouring packs in Myall Lakes National Park, Australia, following the death of two males from one pack due to inter-pack conflict and (three weeks later) the death of the dominant male (one of the original aggressors) from an adjacent pack. [...] A period of social instability followed, with members of each pack detected beyond their original home ranges and forming new breeding pairs. Following the annual breeding season, and a period of approximately six weeks after the end of the conflict, territories had stabilised and approximated pre-conflict territories."
+
+Used data from 22 cameras that were deployed as part of a population survey, and an additional set of cameras deployed at known scent marking sites that collected video to facilitate individual ID.
+
+Used MDv5 to eliminate non-animal images.
+
+
+<br/>**Haas CA, Luymes NW, Hohnen R, Stewart FE. Forest and fire drive moose (deníe) detections near their northern range limit. Wildlife Biology. 2026 Oct:e01751.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+"To quantify the drivers of moose detections near [their] northern range limit we used camera trap data across Thaıdene Nëné Indigenous Protected Area, Canada."  Found that predator behavior was not a significant driver of moose observations; the presence of forest areas was a significant driver.
+
+Deployed 307 cameras across 60 sites.  Used MD (version unspecified) at a confidence of 0.15 to eliminate blanks.
+
+
+<br/>**Mason DS, Sullivan S, Meyer RT, Richardson K. To salvage or save: Monitoring Seed Rain at Snags and Canopy Gaps. Available at SSRN 7477857.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+![Video](https://img.shields.io/badge/-Video-orange)
+
+Assessed whether dead trees (snags) impact seed dispersal in landscapes impacted by drought and tree mortality, particularly whether snags attract seed-dispersing animals.  Found that "snags received nearly five times more seeds and nearly three times more species than canopy gaps".
+
+Deployed cameras at five seed traps in each of four sites, collecting images and video.  Used MDv1000-redwood in AddaxAI to remove non-animal images/videos.  Reviewed images in Timelapse.
+
+
+<br/>**Eacker DR, Merizon R. Abundance and Sex Composition of Moose on the lower Kenai Peninsula, Alaska. White paper, 2026.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+![SpeciesNet](https://img.shields.io/badge/-SpeciesNet-yellow)
+
+"We deployed a network of motion-triggered game cameras between August 2024 and April 2026 ... to estimate moose abundance, sex ratios, calf recruitment, and ecological drivers of space use".
+
+Found that "given that local harvest is already strictly capped under permit hunt TM549 (3 bulls), the observed low density and poor recruitment appear driven by localized top-down predation and environmental constraints rather than hunter harvest."
+
+Deployed 27 cameras.  Used AddaxAI to run MegaDetector and SpeciesNet, reviewed images in Timelapse.
+
+
+<br/>**Magro J, Cremona T, Banks S, Murphy B, Nicholl E, Dixon K. Status of a threatened rodent population in monsoonal northern Australia.  Wildlife Research, 2026.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+Deployed 70 baited cameras to monitor brush-tailed rabbit-rats on the Cobourg Peninsula, which contains what is "likely to be the last rabbit-rat population on the Northern Territory mainland".  Found "a naïve occupancy of 93%, which is currently the highest reported for any population monitored using remote cameras. However, rabbit-rat relative abundance was patchy across the peninsula, influenced by woody plant species composition and increased with time since fire".
+
+Cameras were placed 45 cm above ground, facing a bait canister that was 90 cm away.
+
+Ran MegaDetector through AddaxAI (then EcoAssist), reviewed images in Timelapse.
+
+
+<br/>**Sedlmayr I, Baxter J, Garbett R, Letlojane I, Mwale M, Weckworth B, Schenekar T. Species ecology, behavior, and substrate type shape eDNA detection of mammals at savanna waterholes. bioRxiv. 2026:2026-10.**
+
+"We combined camera trapping with eDNA metabarcoding to investigate drivers of mammal eDNA detection at savanna waterholes in South Africa."
+
+"Camera trapping detected 30 mammal species, whereas eDNA metabarcoding detected 40 species, with 25 species being shared between methods. Body size increased detection probabilities using camera traps but not using eDNA metabarcoding. eDNA detection was strongly influenced by trophic level, with herbivores exhibiting significantly higher eDNA detection rates than omnivores and carnivores. eDNA detection probability further increased with behavioral water interaction intensity, social group size, visitation frequency, and the number of observed individuals, and declined with time elapsed since the last visit of the respective species."
+
+Monitored three waterholes, with three or four cameras at each waterhole.  Collected ~1.1M images.  Used MD (version unspecified) with a threshold of 0.04 to remove blanks, which removed 64% of images.  Reviewed images in Timelapse.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/edn370408-fig-0003-m-500.jpg" width="500">
+
+
+<br/>**DePasquale AN, Batchelor T, Cejalvo Insausti B, Strickland J, Sanchez NV, Mennill DJ, Nevo O, Melin AD. Metrics matter: Modelling plant-frugivore networks in a tropical dry forest ecosystem. bioRxiv. 2026:2026-09.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+![Video](https://img.shields.io/badge/-Video-orange)
+
+"We deployed camera traps in the ... the Costa Rican tropical dry forest ... [to] (1) Quantify plant-frugivore network structure in the tropical dry forest via network, group, and species-level metrics; and (2) Compare metrics between visitation and intake networks."  Found that "the likelihood of consuming fruit on camera differs across species, which may have downstream consequences on other emerging metric estimations. Researchers seeking to build quantitative plant-frugivore networks should therefore consider visitation and intake variables in concert when relying on camera trap data."
+
+Deployed arboreal camera traps at 66 trees, collected 10s videos.
+
+Collected ~140k videos, of which 97% were false triggers.  Used MegaDetector (version not specified) to eliminate blanks (which reduced the dataset to 3,721 videos), reviewed images in Timelapse.  Used a confidence of 0.2 for some cameras, 0.5 for others.
+
+
+<br/>**Iberl K, Kirschner P, Koc A, Hasakova T, Wellstein C, Stenc J. Piloting floral-visitor assemblages: Camera-based monitoring in the cliff-dwelling Eastern Alpine endemic Physoplexis comosa (Campanulaceae). bioRxiv. 2026 Oct 2:2026-10.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+![Video](https://img.shields.io/badge/-Video-orange)
+
+Monitored floral visitors (insects) on a steep cliff face with a Raspberry-Pi-based video camera.  Used MDv5a in AddaxAI to eliminate blanks at a 0.15 confidence threshold.  If I'm reading this correctly, they used MD to detect insects.  It's awesome that this worked, but, NB: I don't recommend this, if this worked, they basically got lucky.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/iberl-2026-500.png" width="500">
+
+
+<br/>**Lieurance W, Hoopes K, Stringham TK, Stoner D, Scasta JD, Beck JL, Schoenecker KA, Thacker E, Hernandez A. Quantifying Free-Roaming Horse Body Condition: A Methodological Investigation Using Game Cameras and Observer Bias Corrections. Rangeland Ecology & Management. 2026 Nov 1;109:180-93.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+This study assesses whether "an automated, remote camera trap system can be used to estimate free-roaming equid body condition".  Find that this method is effective, but using students as scorers requires calibration of scores against an expert reference set.
+
+Collected ~3.7M images from 65 camera traps in CA, NV, UT, and WY.
+
+Used MDv4 to eliminate blanks, reviewed images in Timelapse.
+
+<br/>**Piper C, Eby L, Hossack B, Webster M, Ritter T, Hussy N, Kluge N. Annual Report Investigating how dynamic water availability impacts habitat use and dam persistence of prairie beavers. Project report, 2026.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+This is a preliminary report on an in-progress project.  Deployed 130 cameras along streams with and without beaver dams in Montana, to assess (1) how water availability changes influence beaver habitat use and (2) how water availability and presence of beaver dams influence habitat use by wildlife.
+
+The are using MD (version not specified) with a threshold of 0.05 to eliminate blanks, reviewed images in CPW Photo Warehouse.
+
+
+<br/>**Freeman AC, Warner JW, Smith JL, Tomeček JM. Quantifying American Alligator (Alligator mississippiensis) Nest Depredation by Wild Pigs (Sus scrofa). Animals. 2026 Oct 29;16(21):3408.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+This study "investigated the factors that influenced wild pigs ... to predate on 28 American alligator nests".  Found that "nests that were closer to roads were more likely to be predated by wild pigs whereas nests closer to buildings were not."
+
+Deployed cameras at 28 alligator nests.  Used MDv4 in Camelot.  It sounds like they reviewed all images manually, but used MD as an extra check for things they missed: We employed MegaDetector as an additional verification tool to minimize the risk of oversight in animal detections".
+
+
+<br/>**Cherchia L, Rice WL, Zeller K, Griffin K.  Finding Pixels in a Haystack: Monitoring Tourists and Brown Bears in a Trailless Wilderness Area Using Time-Lapse Photography.  13th International Conference on Monitoring and Management of Visitors in Recreational and Protected Areas (MMV).  2026.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+"We evaluate the performance of the machine learning model MegaDetector on large-viewshed time-lapse image data collected within coastal wilderness areas in Katmai National Park and Preserve, Alaska, USA. Additionally, we perform statistical modeling on brown bear (Ursus arctos gyas) and visitor numbers, to investigate the impact of human presence on bear behavior at foraging sites."
+
+Deployed three cameras, ran MD and reviewed images in Timelapse, assessing precision/recall at a confidence threshold of 50%.  MD version is not specified.  Find that "this object detection model is currently incapable of consistently and accurately detecting a variety of objects in the large camera viewsheds characteristic of Katmai's coastal wilderness areas", i.e. they had low recall at a confidence threshold of 50%.
+
+Breaking the fourth wall: assuming that was MDv5, that's a very very very high confidence threshold!
+
+
+<br/>**Speiser J, Choki K, Lonsinger RC, Cheek C, Cheeseman A. Camera traps using time-lapse triggers improve detections of a semi-aquatic mammal. Wildlife Research. 2026 Oct 19:WR26005.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+"We sought to address the utility of camera traps with programed time-lapse intervals in conjunction with AI to enhance the detection of North American river otters".  Found that "incorporating time-lapse triggers increased river otter detections and reduced detection bias associated with PIR limitations, though it substantially increased image volume, which was effectively mitigated using AI-assisted screening".
+
+Deployed ~70 cameras in South Dakota, on the shore, facing floating wooden platforms in streams.  There was also a camera above each platform, but that's not what was used in this paper.  Used MDv5 with a confidence threshold of 0.2, reviewed images in Timelapse.  Found a 33% false negative rate and an 8% false positive rate.  FN rate was higher (60%) when otters are in the water.
+
+Breaking the fourth wall:
+
+* I would have used a confidence threshold more like 0.05 or 0.1 here; I don't love FP positive rates as low as 8%.
+* That said, MD is indeed a catastrophe on this type of image, I'm surprised it worked as well as it did.  See [images from this very study](https://github.com/agentmorris/MegaDetector/blob/main/megadetector-challenges.md#unusual-camera-angles) on the "MegaDetector challenges" page.  Send me your camera trap images of semi-aquatic mammals!
 
 
 #### <i>Papers from 2025</i>
@@ -4957,44 +5133,6 @@ Look at the relationship between behavior and predation fear in primates, primar
 #### Papers from 2026
 
 ##### Ecology papers
-
-* Appel CL, Lesmeister DB, Chibwana A, Davis RJ, Kamoto S, Kerkering J, Ngosi M, Robertson D, Yackulic CB, Levi T. Spatial ecology and recovery patterns of a translocated mammal community in southern Africa. Biological Conservation. 2026 Dec 1;324:112154.
-
-* Beltrán Francés V. The role of anthropogenic factors on moor macaque (Macaca maura) occupancy and activity patterns in Sulawesi (Indonesia) (Doctoral dissertation, Universidad Veracruzana. Instituto de Neuroetología. Región Xalapa).
-
-* Burgstahler K, Shipley L, Stift A, Woodley S, Thornton D. Effects of wildfire on the distribution of mammals and birds in a working shrub‐steppe landscape. Ecosphere. 2026 Sep;17(9):e70759.
-
-* Alting BF, Pitcher BJ, Campbell-Ward ML, Jordan NR. Observations of Inter‐Pack Conflict and Pack Instability in Contiguous Dingo Packs. Ecology and Evolution. 2026 Sep;16(9):e74376.
-
-* Haas CA, Luymes NW, Hohnen R, Stewart FE. Forest and fire drive moose (deníe) detections near their northern range limit. Wildlife Biology. 2026 Oct:e01751.
-
-* Mason DS, Sullivan S, Meyer RT, Richardson K. To salvage or save: Monitoring Seed Rain at Snags and Canopy Gaps. Available at SSRN 7477857.
-
-* Ross I, Mallory ML, Rock JC, Gutowsky SE. Utility of camera traps for evaluating temporal and spatial patterns in predator presence at burrowing seabird colonies. Avian Conservation and Ecology. 2026 May 28;21(1).
-
-* Eacker DR, Merizon R. Abundance and Sex Composition of Moose on the lower Kenai Peninsula, Alaska. 2026.
-
-* Magro J, Cremona T, Banks S, Murphy B, Nicholl E, Dixon K. Status of a threatened rodent population in monsoonal northern Australia.  Wildlife Research, 2026.
-
-* Sedlmayr I, Baxter J, Garbett R, Letlojane I, Mwale M, Weckworth B, Schenekar T. Species ecology, behavior, and substrate type shape eDNA detection of mammals at savanna waterholes. bioRxiv. 2026:2026-10.
-
-* Daecher F, Venkatesh S, Ayan A, Weerathunga US, Pushpakumara TV, Abeywardana VP, Thaufeek UL, de Silva S. A training protocol for human classification of Asian elephant images from trail cameras. bioRxiv. 2026:2026-09.
-
-* DePasquale AN, Batchelor T, Cejalvo Insausti B, Strickland J, Sanchez NV, Mennill DJ, Nevo O, Melin AD. Metrics matter: Modelling plant-frugivore networks in a tropical dry forest ecosystem. bioRxiv. 2026:2026-09.
-
-* Iberl K, Kirschner P, Koc A, Hasakova T, Wellstein C, Stenc J. Piloting floral-visitor assemblages: Camera-based monitoring in the cliff-dwelling Eastern Alpine endemic Physoplexis comosa (Campanulaceae). bioRxiv. 2026 Oct 2:2026-10.
-
-* Lieurance W, Hoopes K, Stringham TK, Stoner D, Scasta JD, Beck JL, Schoenecker KA, Thacker E, Hernandez A. Quantifying Free-Roaming Horse Body Condition: A Methodological Investigation Using Game Cameras and Observer Bias Corrections. Rangeland Ecology & Management. 2026 Nov 1;109:180-93.
-
-* Piper C, Eby L, Hossack B, Webster M, Ritter T, Hussy N, Kluge N. Annual Report Investigating how dynamic water availability impacts habitat use and dam persistence of prairie beavers. Project report, 2026.
-
-* Freeman AC, Warner JW, Smith JL, Tomeček JM. Quantifying American Alligator (Alligator mississippiensis) Nest Depredation by Wild Pigs (Sus scrofa). Animals. 2026 Oct 29;16(21):3408.
-
-* Cherchia L, Rice WL, Zeller K, Griffin K.  Finding Pixels in a Haystack: Monitoring Tourists and Brown Bears in a Trailless Wilderness Area Using Time-Lapse Photography.  13th International Conference on Monitoring and Management of Visitors in Recreational and Protected Areas (MMV).  2026.
-
-* Creany N.  Bringing Computer Vision into Focus for Visitor Use Monitoring in Protected Areas. 13th International Conference on Monitoring and Management of Visitors in Recreational and Protected Areas (MMV).  2026.
-
-* Speiser J, Choki K, Lonsinger RC, Cheek C, Cheeseman A. Camera traps using time-lapse triggers improve detections of a semi-aquatic mammal. Wildlife Research. 2026 Oct 19:WR26005.
 
 ##### Technical methods papers
 
