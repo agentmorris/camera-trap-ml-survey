@@ -186,7 +186,7 @@ Reconyx mostly makes cameras, but their mobile app includes what appears to be c
 
 > <https://scoutmindapp.com>
 
-Client-side Windows tool for monitoring offline or online cameras; uses MD for blank/animal/person/vehicle categorization, and SpeciesNet for species suggestions.  Includes re-ID functionality.
+Cross-platform client-side tool for monitoring offline or online cameras; uses MD for blank/animal/person/vehicle categorization, and SpeciesNet for species suggestions.  Includes re-ID functionality.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/scoutmind_1000.jpg" width="500">
 
