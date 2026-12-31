@@ -1854,6 +1854,81 @@ Breaking the fourth wall:
 * That said, MD is indeed a catastrophe on this type of image, I'm surprised it worked as well as it did.  See [images from this very study](https://github.com/agentmorris/MegaDetector/blob/main/megadetector-challenges.md#unusual-camera-angles) on the "MegaDetector challenges" page.  Send me your camera trap images of semi-aquatic mammals!
 
 
+<br/>**Tabak M. Which camera-trap images to review? Estimating occupancy from a small part of a survey. EcoEvoArxiv, 2026.**
+
+![LILA](https://img.shields.io/badge/-LILA-4444aa)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+![SpeciesNet](https://img.shields.io/badge/-SpeciesNet-yellow)
+
+Compare different methods for choosing images to review based on SpeciesNet results, and assesses how those methods impact presence analysis.
+
+Used MD and SpeciesNet v4.0.  All review was simulated, since the data was pre-labeled (data came from LILA).  Used Caltech Camera Traps, WSU Lynx, Snapshot Safari ANPR, and Nkhotakota Camera Traps.  Resized images to 1024px.
+
+Compared five ways of choosing images to review, and varied the fraction of images reviewed from 2% to 50%:
+
+* Random
+* Random, excluding blanks (at a 0.5 threshold)
+* One capture event from each camera, round robin
+* "Close calls": Initially random, then based on uncertainty from a model that gets fine-tuned after each iteration
+* "Confirm": confident suggestions of new observations at a site, falling back to "close calls"
+
+"Where SpeciesNet knew the fauna, its suggestions alone gave occupancy close to the full review’s on average: the MAE was 0.06 on CCT, 0.09 on WSU Lynx, and 0.12 at APNR (median absolute error 0.03 on each; Fig. 2, dotted lines). On Nkhotakota, the MAE was 0.24 (median 0.11), largely because SpeciesNet named several of the reserve’s species as related species from elsewhere."
+
+Results favored the "confirm" strategy: "Reviewing only the camera-trap images that an occupancy model needs gave estimates close to a full review’s for a small part of its effort."
+
+Lands on the following recommendation:
+
+> Before reviewing, choose the sites and the occasion length ... Then review in two steps:
+> 
+> (1) Spread: review two capture events with animals from each camera in turn, and train a model of the project’s species on them.
+> (2) Confirm: in rounds (here about 2% of the images each), review the capture event with the most confident suggestion of each species-site-week not yet confirmed; retrain after each round.
+> 
+> Stop when a round confirms fewer than one new species-site-week for every five capture events reviewed, and estimate occupancy from the reviews.
+
+
+<br/>**Cunha F, Colonna JG, Santos EM. PuTR-CouT: Counting-by-Tracking in Camera-Trap Image Sequences. arXiv preprint arXiv:2609.05038. 2026 Sep 4.**
+
+![LILA](https://img.shields.io/badge/-LILA-4444aa)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+Propose a tracking-based mechanism for counting individuals in camera trap sequences (i.e., group size estimation), subject to the constraint that we don't have a giant pile of sequences where individual tracks are labeled.  Use MDv1000-redwood (threshold 0.4) to get boxes, then train a novel model to associate boxes across frames.  They initialize that model with pseudo-labels generated based on sequences that only have one animal per frame (so it's *almost* always the same animal in each frame), then they simulate multi-animal tracks by imagining that those single-animal tracks were present on the same image.  Used MegaDescriptor to translate boxes into embeddings, and use those embeddings as tokens into the transformer model that does the association and tracking.  Train a custom Swin-B classifier to assign tracks to species.
+
+Achieve SOTA results on iWildCam 2021.
+
+Code is [here](https://github.com/alcunha/iwildcam2021ufam).
+
+Also see a related preprint: "Cunha F, Colonna JG, Santos EM. Counting Animals in Camera-Traps Image Sequences without Count Labels: Winning Solution to the iWildCam 2021 Challenge. arXiv preprint arXiv:2609.03233. 2026 Sep 3."
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/putr-cout-300.png" width="300">
+
+
+<br/>**Anschau M, Denman S, Hocking G, Hamilton G. Confidence Thresholds: Towards an Automated Workflow for Unmarked Wildlife Population Modelling With Camera Trap Data. Ecology and Evolution. 2026 Sep;16(9):e74227.**
+
+Train a custom classifier for Australian wildlife, compare automated classification results to human annotations wrt abundance estimates.
+
+Used 216k images from Tasmania.  Annotated ~3k images in LabelImg, and trained lots of YOLO models, then trained an ensemble of all of those YOLO models.  Found that with a suitably high confidence threshold, abundance estimates for macropods from the detector labels were similar to those based on human annotations.
+
+<br/>**Magaldi H, Dubus G, Katumba R, Rugonge H, Kasekendi I, Allassonnière-Tang M, Krief S. Bridging Local Ecological Knowledge and Remote Sensing for Wildlife Assessment and Conservation: Insights from Sebitoli, Kibale National Park, Uganda. Environments. 2026; 13(9): 496.**
+
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+
+Demonstrate complementarity across camera traps, PAM, and local ecological knowledge for presence surveys: "No single method captured the full community: CT and PAR combined detected 61% of taxa within their joint taxonomic scope, against 50% for the best single sensor, while LEK alone returned a non-zero score for all 54 species, including every reptile and most taxa currently outside classifier coverage."
+
+Deployed 20 camera traps, analyzed them with MDv5 and DeepForestVision (DFV).  IIUC, the analysis is based directly on DFV output, without human review.
+
+
+<br/>**Meliane MK, Guthrie JM, Ellington EH. Are we there yet? Reliable occupancy modeling from AI-labeled trail camera data. Conservation Science and Practice. 2026:e70367.**
+
+![Ecology Paper](https://img.shields.io/badge/-Ecology_Paper-lightgrey)
+![MegaDetector](https://img.shields.io/badge/-MegaDetector-aa4444)
+![SpeciesNet](https://img.shields.io/badge/-SpeciesNet-yellow)
+
+Evaluate the suitability of SpeciesNet predictions to directly drive occupancy models for wtd, wild pig, bobcat, and coyote in FL.  Conclude that false positives have a significant impact on occupancy models, and proposed "false-positive-informed occupancy models".
+
+Deployed 48 cameras, processed images through SpeciesNet 4.0 via AddaxAI.  Got SpeciesNet F1 scores of 0.98, 0.95, 0.90, and 0.95 for wtd, wild pig, coyote, and bobcat, respectively.
+
+Find that FPs are correlated with environmental variables, and propose compensating for those variables when building occupancy models.
+
 #### <i>Papers from 2025</i>
 
 <br/>**Mason RT, Rendall AR, Sinclair RD, Pestell AJ, Ritchie EG. What's on the menu? Examining native apex- and invasive meso-predator diets to understand impacts on ecosystems. Ecological Solutions and Evidence. 2025 Apr;6(2):e70032.**
@@ -5136,7 +5211,7 @@ Look at the relationship between behavior and predation fear in primates, primar
 
 ##### Technical methods papers
 
-* Tabak M. Which camera-trap images to review? Estimating occupancy from a small part of a survey. EcoEvoArxiv, 2026.
+*Cowans A, Lambin X, Hare D, Sutherland C. Improving the integration of artificial intelligence into existing ecological inference workflows. Methods in Ecology and Evolution. 2026 Feb;17(2):228-37.*
 
 * Kim JY, Woo H, Kim TS, Jang GS, Choi J, Lee Y. A regional deep learning baseline for camera-trap wildlife detection in South Korean forests. Ecological Informatics. 2026 Nov 12:104148.
 
@@ -5156,13 +5231,7 @@ Look at the relationship between behavior and predation fear in primates, primar
 
 * Fergus P. From Hosted Service to Field-Owned Infrastructure: Open, Self-Hosted Real-Time Camera-Trap Alerting with Regional Open-Weight Models. arXiv preprint arXiv:2611.18751. 2026 Nov 11.
 
-* Wittekind M, Dierkes PW, Schneider S. Deep Learning‐Based Monitoring of European Hamster Activity. Ecology and Evolution. 2026 Sep;16(9):e74267.
-
 * Rosenberg B, Zhou M, Wolf N, Mathis MW, Harris BP, Mathis A. Individual identification of brown bears using pose-aware metric learning. Current Biology. 2026 Feb 2;36(3):645-59.
-
-* Cunha F, Colonna JG, Santos EM. PuTR-CouT: Counting-by-Tracking in Camera-Trap Image Sequences. arXiv preprint arXiv:2609.05038. 2026 Sep 4.
-
-* Anschau M, Denman S, Hocking G, Hamilton G. Confidence Thresholds: Towards an Automated Workflow for Unmarked Wildlife Population Modelling With Camera Trap Data. Ecology and Evolution. 2026 Sep;16(9):e74227.
 
 * Aamir M, Shin S, Muramatsu N, Wijers M, Patel A, Loveridge A, Markham A. WildDepth-v2: A Synchronized RGB--LiDAR--Radar Dataset and Benchmark for Metric Depth, Motion, and Tracking of Wildlife. arXiv preprint arXiv:2610.31123. 2026 Oct 22.
 
@@ -5172,25 +5241,15 @@ Look at the relationship between behavior and predation fear in primates, primar
 
 * Vallabhajosyula MS, Molakalmuru GG, Khuvis S, Karthikeyan N, Freeman N, Garcia C, Stubbs J, Plale B, Ramnath R. From HPC to Edge: A Web-Based Workflow for AI Model Testing and Deployment. InProceedings of the Practice and Experience in Advanced Research Computing 2026: Resilient Roots+ Empowered Communities 2026 Jul 26 (pp. 1-5).
 
-* Cunha F, Colonna JG, Santos EM. Counting Animals in Camera-Traps Image Sequences without Count Labels: Winning Solution to the iWildCam 2021 Challenge. arXiv preprint arXiv:2609.03233. 2026 Sep 3.
-
-* Cohen A, Schliep EM, Kays R, Alyetama M, Snider M. Improving ecological inference and uncertainty quantification from camera trap data through the fusion of AI confidences and manual annotations. arXiv preprint arXiv:2605.13660. 2026 May 13.
-
-* Magaldi H, Dubus G, Katumba R, Rugonge H, Kasekendi I, Allassonnière-Tang M, Krief S. Bridging Local Ecological Knowledge and Remote Sensing for Wildlife Assessment and Conservation: Insights from Sebitoli, Kibale National Park, Uganda. Environments. 2026; 13(9): 496.
-
 * Alencar L, Cunha F, dos Santos EM. Advancing Biodiversity Monitoring by Integrating Multimodal AI Models into Camera Trap Workflow. Journal of the Brazilian Computer Society. 2026 Apr 15;32(1):677-89.
 
 * Salako J, Gordon K, Jeantet L. Annotation-Efficient Object Detection of Endangered Western Leopard Toads in Camera Trap Imagery for Assessing Wildlife Tunnel Use. In Third Workshop on Computer Vision for Ecology, 2026.
-
-* Meliane MK, Guthrie JM, Ellington EH. Are we there yet? Reliable occupancy modeling from AI-labeled trail camera data. Conservation Science and Practice. 2026:e70367.
 
 * McMurry S, Goldstein B, Alyetama M, Kays R. Automated Parameter Estimation for Camera Trap Density Models Using Computer Vision-Enhanced Distance Sampling. bioRxiv. 2026 Jun 16:2026-06.
 
 * Magaldi, H., d’Audiffret, T., Akomo-Okoue, E.F., Amarasekaran, B., Anderson, N., Auger, C., Cappelle, N., Cornélis, D., Cornette, R., Deschner, T. and Dubus, G., 2026, August. DeepForestVisionV2: Ecology-Driven Taxonomy Expansion for Camera-Trap Monitoring in African Tropical Forests. In International Conference on Pattern Recognition (pp. 252-265). Cham: Springer Nature Switzerland.
 
 * Wasmuht D, Brookes O, Schall M, Palencia P, Beirne C, Burghardt T, Mirmehdi M, Kühl H, Arandjelovic M, Pottie S, Bermant P. The sa-fari dataset: Segment anything in footage of animals for recognition and identification. InProceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026 (pp. 21679-21689).
-
-* Cowans A, Lambin X, Hare D, Sutherland C. Improving the integration of artificial intelligence into existing ecological inference workflows. Methods in Ecology and Evolution. 2026 Feb;17(2):228-37.
 
 * Alharbi QM. Benchmarking and Adapting Open-Vocabulary Object Detection on Near-IR Camera-Trap Imagery (Master's thesis, University of Idaho). 2026.
 
@@ -5260,6 +5319,8 @@ Look at the relationship between behavior and predation fear in primates, primar
 
 ##### Technical methods papers
 
+* Cohen A, Schliep EM, Kays R, Alyetama M, Snider M. Improving ecological inference and uncertainty quantification from camera trap data through the fusion of AI confidences and manual annotations. arXiv preprint arXiv:2605.13660. 2026 May 13.
+
 * Santoro S, Gutiérrez‐Zapata S, Bautista C, Beery S, Calzada J, Dussert G, Fernández‐Berni J, Frauendorf M, Henrich M, Iannarilli F, Liefting Y. More Tools Than Users: A Scoping Review of Image‐Processing Automation in Mammal Camera Trapping. Mammal Review. 2026 Dec;56(4):e70052.
 
 * Muhammad S, Xiang W, Mann S, Han K, Nair S. TemporalSwin-FPN Net: A Novel Pipeline for Metadata-Driven Sequence Classification in Camera Trap Imagery. 2024 International Conference on Digital Image Computing: Techniques and Applications (DICTA) 2024 Nov 27 (pp. 616-623). IEEE.
@@ -5295,6 +5356,8 @@ Look at the relationship between behavior and predation fear in primates, primar
 ### Papers that are more or less pre-publication / alternative versions of another paper that is already included
 
 ...or were otherwise redundant or out of scope in a way that made summarization unnecessary.  This section is basically here to remind me that I've already come across something.
+
+* Wittekind M, Dierkes PW, Schneider S. Deep Learning-Based Monitoring of European Hamster Activity. Ecology and Evolution. 2026 Sep;16(9):e74267.  Note to self: trained a YOLOv8n model on O(3k) boxes.
 
 * Marpegan L, Haedo KC, Pozzi C. Improving manual tagging of camera trap videos for wildlife studies: a visual assistance tool applied to the endangered huillin Lontra provocax. Wildlife Biology. 2026 Mar:e01539.  Note to self: this one was on the line, it's a video labeling interface that shows frame-to-frame differencing, but doesn't use AI, so I left it out.
 
