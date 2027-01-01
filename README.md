@@ -252,19 +252,17 @@ Australia-specific deployment of Agouti, supporting SpeciesNet, MD, and several 
 
 #### WildObserve
 
-> https://www.qsc.earth/WildObserve/index.html
+> <https://www.qsc.earth/WildObserve/index.html>
 
 Client-side app for AI-assisted image review.  Supports MD and SpeciesNet.
-
-> https://www.qsc.earth/WildObserve/index.html
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildobserve-screenshot_1000.jpg" width="500">
 
 #### wildtag
 
-> https://huggingface.co/spaces/chrissuthy/wildtag-manual  
+> <https://huggingface.co/spaces/chrissuthy/wildtag-manual  >
 
-> https://sutherlandecology.com/software.html
+> <https://sutherlandecology.com/software.html>
 
 Client-side app for processing images through AI models.  Supports DeepFaune, SpeciesNet, and MDv5a.
 
@@ -272,9 +270,9 @@ Client-side app for processing images through AI models.  Supports DeepFaune, Sp
 
 #### WildTracker / StickyBeak AI
 
-> https://wildtracker.com.au/  
+> <https://wildtracker.com.au>
 
-> https://wildtracker.com.au/stickybeak-ai/
+> <https://wildtracker.com.au/stickybeak-ai>
 
 "WildTracker is a tool for private landholders to upload, tag, and share camera trap images of Tasmania’s exceptional wildlife."
 
