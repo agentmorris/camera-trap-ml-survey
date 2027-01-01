@@ -11,7 +11,6 @@ Maintained by [Dan Morris](http://dmorris.net).  Disclosure of what I work on: I
 [Camera trap systems using ML](#camera-trap-systems-using-ml)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Systems in active development](#systems-that-appear-to-be-in-active-development)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Systems that appear to be less active](#systems-that-appear-to-be-less-active)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Systems that appear not to exist any more](#systems-that-appear-not-to-exist-any-more)  
 [OSS repos about ML for camera traps](#oss-repos-about-ml-for-camera-traps)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Active repos](#last-updated--2021)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Less active repos](#last-updated--2021-1)  
@@ -38,6 +37,8 @@ Maintained by [Dan Morris](http://dmorris.net).  Disclosure of what I work on: I
 ## Camera trap systems using ML
 
 I've broken this category out into "systems that look like they're being actively developed" and "systems that are less active".  This assessment is based on visiting links and searching the Web; if I've incorrectly put something in the latter category, please <a href="mailto:agentmorris+cameratrapsurvey@gmail.com">let me know</a>!
+
+There used to be a third category called "systems that appear not to exist any more"; those have been moved to an [archive page](archive.md).
 
 ### Systems that appear to be in active development
 
@@ -101,12 +102,19 @@ Open-source client-side tool that runs a variety of models (MD, SpeciesNet, cust
 
 #### CamTrap Detector
 
-* [Home](https://camtrap.net/detector)
-* [Source](https://github.com/bencevans/camtrap-detector)
+> <https://camtrap.net/detector>
 
-Open-source client-side tool for running MegaDetector, including various postprocessing steps.
+[Open-source](https://github.com/bencevans/camtrap-detector) client-side tool for running MegaDetector, including various postprocessing steps.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/camtrap-detector_1000.png" width="500">
+
+#### Declas
+
+> <https://stangandaho.github.io/declas>
+
+[Open-source](https://github.com/stangandaho/declas), cross-platform client-side tool for running MD and species classifiers.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/declas_1000.jpg" width="500">
 
 #### DeepFaune
 
@@ -331,21 +339,22 @@ This is a bit of an outlier on this list... Zooniverse is a platform for engagin
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zooniverse00_1000.png" width="500">
 
-#### Bounding Box Editor and Exporter (BBoxEE)
+#### Cacophony Project (2040) Thermal Predator Camera
 
-> <https://github.com/persts/BBoxEE>
+* [Home](https://www.2040.co.nz/collections/frontpage/products/thermal-predator-camera)
+* [Demo video](https://www.youtube.com/watch?v=eiopklk5iic)
 
-Client-side tool for semi-automated labeling of camera trap images.
+Thermal camera with a cloud-based AI service.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image2_951.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/2040-thermal_1000.jpg" width="500">
 
-#### Declas
+#### Camelot
 
-> <https://stangandaho.github.io/declas>
+> <https://gitlab.com/camelot-project/camelot>
 
-[Open-source](https://github.com/stangandaho/declas), cross-platform client-side tool for running MD and species classifiers.
+Open-source, runs in Java in a browser.  Supported integration with a remote AI server for a while, no longer appears to.  This is the only camera trap image management/review system I'm aware of that appears to be somewhat widely used that does not currently (2027.01) support AI, but it seems silly to boot it off of this page on that basis.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/declas_1000.jpg" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image17_900.jpg" width="500">
 
 #### Dudek AI Image Toolkit
 
@@ -354,23 +363,6 @@ Client-side tool for semi-automated labeling of camera trap images.
 Cloud-based platform that leverages MDv5.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/dudek_565.jpg" width="500">
-
-#### ecoSecrets
-
-* [Code](https://github.com/naturalsolutions/ecoSecrets)
-* [Docs](https://natural-solutions.gitlab.io/geonature/annotation/)
-
-Open-source Web app for processing camera trap images.  Docs refer to the image processing approach presented in [Zhang et al.](https://ieeexplore.ieee.org/abstract/document/7523423); MegaDetector is also mentioned in the code.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ecosecrets-docs_1000.jpg" width="500">
-
-#### EventFinder
-
-> <http://cs.kingsu.ca/~mjanzen/CameraTrapSoftware.html>
-
-Java-based tool to separate empty from non-empty images using background subtraction and color histogram comparisons.  Also see the associated [paper](https://link.springer.com/article/10.1007/s10661-019-7518-9).  Uses MD and a custom moose/elk/deer classifier in the "EventFinder Suite" version, released in 2025.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/eventfinder_1000.jpg" width="500">
 
 #### Grizzly Systems
 
@@ -388,17 +380,25 @@ Image management and analysis software used at Panthera; includes machine learni
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/panthera-ids_1000.jpg" width="500">
 
-#### Cacophony Project (2040) Thermal Predator Camera
-
-* [Home](https://www.2040.co.nz/collections/frontpage/products/thermal-predator-camera)
-* [Demo video](https://www.youtube.com/watch?v=eiopklk5iic)
-
-Thermal camera with a cloud-based AI service.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/2040-thermal_1000.jpg" width="500">
-
-
 ### Systems that appear to be less active
+
+...but still appear to exist.
+
+#### ecoSecrets
+
+> <https://natural-solutions.gitlab.io/geonature/annotation>
+
+[Open-source](https://github.com/naturalsolutions/ecoSecrets) Web app for processing camera trap images.  Docs refer to the image processing approach presented in [Zhang et al.](https://ieeexplore.ieee.org/abstract/document/7523423); MegaDetector is also mentioned in the code.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/ecosecrets-docs_1000.jpg" width="500">
+
+#### Bounding Box Editor and Exporter (BBoxEE)
+
+> <https://github.com/persts/BBoxEE>
+
+Client-side tool for semi-automated labeling of camera trap images.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image2_951.jpg" width="500">
 
 #### BuckTracker
 
@@ -408,61 +408,9 @@ App associated with [SpyPoint](https://www.spypoint.com) trail cameras, allowing
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/APP_Link_EN.png" width="200">
 
-#### Camelot
-
-> <https://gitlab.com/camelot-project/camelot>
-
-Open-source, runs in Java in a browser.  Developed in consultation with Fauna & Flora International.  Preliminary integration with MegaDetector allows selective review of human/animal/empty/vehicle images.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image17_900.jpg" width="500">
-
-#### CAMinos
-
-> <https://www.ischool.berkeley.edu/projects/2021/caminos-intelligent-trail-camera-annotation>
-
-This looks to have been a student project, so normally I would say it's unfair to call it "inactive", but the page and video are so slick by the standards of student projects that my intention is to give it props by including it here.
-
-Online annotation tool that combines MDv5 with a species classifier.
-
-* [Home](https://www.ischool.berkeley.edu/projects/2021/caminos-intelligent-trail-camera-annotation)
-* [Video](https://www.youtube.com/watch?v=LUnNxLg2qTo&ab_channel=StevenLeung)
-* [Writeup](https://www.ischool.berkeley.edu/sites/default/files/sproject_attachments/copy_of_caminos_final_presentation.pdf)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/caminos_1000.jpg" width="500">
-
-#### FASTCAT-Cloud
-
-> <https://service.fastcat-cloud.org>
-
-Online platform with several custom detectors for European wildlife, trained on GBIF data, which can be accessed via a Web demo or an API.  Integrated with <a href="https://www.ispotnature.org/">iSpot</a> (an iNat-like platform for biodiversity observation logging).  Also has a human/blank model, but details are not available on the Web page.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/fastcat-cloud-detection_838.jpg" width="500">
-
-#### Mbaza
-
-> <https://appsilon.com/data-for-good/mbaza-ai>
-
-Open-source, client-side Shiny app that includes image review and client-side classifiers for two African ecosystems.  Code is <a href="https://github.com/Appsilon/mbaza">here</a>.  More information <a href="https://appsilon.com/mbaza-shiny-app-case-study/">here</a>, <a href="https://appsilon.com/applying-ai-to-nature-conservation/">here</a>, and <a href="https://appsilon.com/gabon-wildlife-ai-for-biodiversity-conservation/">here</a>.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/mbaza1_800.png" width="500">
-
-#### MooseDar
-
-> <https://www.moosedar.com>
-
-Thermal-camera-based system that uses CNNs to detect moose, for accident prevention.
-
-#### Where's the Bear?
-
-> <https://www.cs.ucsb.edu/~ckrintz/projects/wtb.html>
-
-IoT system with computer vision pieces for managing camera traps, currently in Southern California. They refer to having processed 1.2M images, and have used Inception with some clever synthetic data generation to get pretty good results.
-
-"...is deployed at the UCSB Sedgwick Reserve, a 6000 acre site for environmental research and used to aggregate, manage, and analyze over 1.12M images."
-
 #### Wild.ai
 
-> <https://www.wildai.it/>
+> <https://www.wildai.it>
 
 Still "coming soon" as of 2026.02, keeping here for tracking.
 
@@ -475,82 +423,6 @@ Web-based platform for processing camera trap images, targeted for Southern Afri
 Not to be confused with [Wild.ID](https://github.com/ConservationInternational/Wild.ID) (a desktop tool for camera trap image processing that was used by the TEAM Network prior to Wildlife Insights) or [Wild-ID](https://faculty-directory.dartmouth.edu/douglas-thomas-bolger) (a desktop tool to accelerate the identification of individual animals).
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/wildid-thumb_1000.jpg" width="500">
-
-#### Wildlife Institute of India CaTRAT
-
-> <https://wii.gov.in/publications/software/tiger-monitoring-software>
-
-CaTRAT (Camera Trap Data Repository and Analysis Tool) is an internal tool used by the Wildlife Institute of India, the National Tiger Conservation Authority, and regional wildlife authorities to accelerate the processing of camera trap images, with a focus on population surveys for tigers and snow leopards.  Not a lot of information is publicly available, but [this paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0322136) suggests that CaTRAT uses [ExtractCompare](http://conservationresearch.org.uk/Home/ExtractCompare/index.html) for individual tiger identification. [This article](https://www.outdoorjournal.com/indias-tiger-census-sets-a-world-record-ahead-of-international-tigers-day-2020/) suggests that HotSpotter is used as well, but I can't verify that anywhere else.  ([June 2025 story](https://timesofindia.indiatimes.com/india/scientists-use-clever-trick-to-count-ghosts-of-the-mountains/articleshow/122014350.cms), [July 2025 story](https://india.mongabay.com/2025/07/snow-leopard-survey-finds-the-elusive-cat-thriving/))
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/CaTRAT.jpg" width="500">
-
-### Systems that appear not to exist any more
-
-This assessment is based mostly on 404's, please let me know if I've missed the boat on any of these moving somewhere I couldn't find them.
-
-#### Wildlife Observer Network Image ID+
-
-> <https://wildlifeobserver.net/imageidplus>
-
-Web-based system that takes a zipfile of camera trap images and produces an estimate of the presence/number of animals in each image.
-
-#### CAIMAN
-
-> <https://sensingclues.org/caiman>
-
-Cloud-based, AI-enabled system for camera trap image processing.  Integrated with online spatial analysis tools ([Focus](https://sensingclues.org/focus) and [WildCAT](https://sensingclues.org/wildcat)).  Listed as "available by the end of 2021", but not yet available as of 10/2024.
-
-#### DeCaTron
-
-* [Home](https://www.thinkevolveconsulting.com/green-ai-products)
-* [Demo video](https://www.youtube.com/watch?v=QvNMJo3momQ)
-
-AI-driven tool for camera trap image review, with spatial analytics.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/decatron_784.jpg" width="500">
-
-#### RECONN.AI
-
-> <https://www.reconn.ai>
-
-Cloud-based tool that includes a detector and species classifier.  Documentation suggests the classifier is tailored for the American Midwest.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/reconn-ai_1000.jpg" width="500">
-
-#### ClassifyMe
-
-> <https://classifymeapp.com>
-
-Thick-client tool that allows a menu of Yolov2-based models.  Five models are provided out of the gate, trained primarily on open data sets (Snapshot Serengeti, Caltech Camera Traps, Snapshot Wisconsin).  Downloadable by request.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/classifyme_699.jpg" width="500">
-
-#### Mala ML
-
-AI-accelerated review tool that advertises both browser-based and desktop experiences.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/mala.jpg" width="500">
-
-#### Trailcam Data
-
-> <https://www.trailcamdata.com>
-
-System for removing false positives from camera trap image collections. Unclear if this is automated or manual; I think manual.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image3_740.jpg" width="500">
-
-<!--
-
-#### SnapCat
-
-> <https://www.snapcatconservation.org/our-product>
-
-TF model and maybe front-end, with plans to build a smart camera trap. Not sure how far along they are, but their Web page is nice, and they definitely make stuff, since they made this neat [waterproof scale for penguins](https://blog.synapse.com/post/how-much-does-a-magellanic-penguin-weigh).
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image1_986.jpg" width="500">
-
--->
-
 
 ## OSS repos about ML for camera traps
 
