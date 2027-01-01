@@ -1,8 +1,6 @@
 # Everything I know about ML and camera traps: archive
 
-## Camera trap systems using ML
-
-### Systems that appear not to exist any more
+## Camera trap systems using ML (archive)
 
 This assessment is based mostly on 404's, please let me know if I've missed the boat on any of these moving somewhere I couldn't find them.
 
@@ -104,4 +102,80 @@ AI-accelerated review tool that advertises both browser-based and desktop experi
 System for removing false positives from camera trap image collections. Unclear if this is automated or manual; I think manual.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image3_740.jpg" width="500">
+
+## Manual labeling tools (archive)
+
+#### Review papers about labeling tools
+
+Sneaking these in before I get to the list of actual labeling tools.  These aren't necessarily <i>just</i> about labeling tools, but if they're in this section, they at least contain a good review of labeling tools.
+
+* Wearn, O., & Glover-Kapfer, P. (2017). <a href="https://www.wwf.org.uk/conservationtechnology/camera-trap.html">Camera-trapping for Conservation: a Guide to Best-practices</a>. WWF-UK: Woking, UK. ([pdf](https://www.wwf.org.uk/sites/default/files/2019-04/CameraTraps-WWF-guidelines.pdf))
+
+* Young, S., Rode-Margono, J., & Amin, R. (2018). <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.4464">Software to facilitate and streamline camera trap data management</a>: a review. Ecology and Evolution, 8(19), 9947-9957.
+
+#### eMammal (Smithsonian)
+
+> <https://emammal.si.edu/>
+
+Software package and Smithsonian-hosted storage. All labeling happens through their tool prior to upload. Data stored by Smithsonian, owned by individual data set owners, and released to collaborators upon request.
+
+I've worked with a lot of camera trap data, and I will say that because the tool enforces consistent metadata at the time of labeling, in terms of organization and matching images to labels, data coming through eMammal is an order of magnitude cleaner than anything I've worked with from any other source. eMammal metadata is provided in the Camera Trap Metadata Standard (XML variant).
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image13_580.jpg" width="500">
+
+#### SPARC'd
+
+> <https://github.com/CulverLab/sparcd>
+
+Thick-client Java-based tool. Open-source.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sparcd_1000.jpg" width="500">
+
+#### Reconyx MapView
+
+> <https://www.reconyx.com/software/mapview>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image20_1000.jpg" width="500">
+
+#### CameraSweet
+
+> <https://smallcats.org/camerasweet>
+
+Series of command-line tools for image organization and annotation used by the Small Wild Cat Conservation Foundation.
+
+#### Zip Classifier
+
+> <https://zip.org.nz/products-list/2022/5/zip-classifier>
+
+Thick-client Windows tool for tagging camera trap images.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zip-classifier_1000.jpg" width="500">
+
+#### Vixen
+
+> <https://github.com/vixen-project/vixen>
+
+Open-source, multi-platform, thick-client (Python). As of 8/22, this appears to have been last updated in \~2019.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image18_1000.jpg" width="500">
+
+#### Aardwolf2
+
+> <https://github.com/yathin/aardwolf2>
+
+> <https://sourceforge.net/projects/aardwolf/>
+
+As of version 2, this is browser-based (but runs locally) (v1 was a thick-client app). Linux only.
+
+As of 8/22, last update appears to be \~2017.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image16_975.jpg" width="500">
+
+#### Camera Trap Manager
+
+> <https://github.com/benizar/cameratrapmanager>
+
+".NET desktop application for managing pictures taken by automatic camera traps"
+
+As of 8/22, the last update appears to have been \~2016.
 

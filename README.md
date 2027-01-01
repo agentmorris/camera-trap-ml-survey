@@ -12,16 +12,11 @@ Maintained by [Dan Morris](http://dmorris.net).  Disclosure of what I work on: I
 &nbsp;&nbsp;&nbsp;&nbsp;[Systems in active development](#systems-that-appear-to-be-in-active-development)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Systems that appear to be less active](#systems-that-appear-to-be-less-active)  
 [OSS repos about ML for camera traps](#oss-repos-about-ml-for-camera-traps)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Active repos](#last-updated--2021)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Less active repos](#last-updated--2021-1)  
 [Publicly-available ML models for camera traps](#publicly-available-ml-models-for-camera-traps)  
 [Smart camera traps](#smart-camera-traps)  
 [Manual labeling tools people use for camera traps](#manual-labeling-tools-people-use-for-camera-traps)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Review papers about labeling tools](#review-papers-about-labeling-tools)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Tools in active development](#tools-that-appear-to-be-online-or-were-last-updated--2021)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Tools that appear to be less active](#tools-that-appear-to-be-less-active)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Non-camera-trap-specific labeling tools that people use for camera trap data](#non-camera-trap-specific-labeling-tools-that-people-use-for-camera-trap-data)  
-[Post-hoc analysis tools people use for camera trap data](#post-hoc-analysis-tools-people-use-for-camera-trap-data)  
+[Spatial analysis tools people use for camera trap data](#spatial-analysis-tools-people-use-for-camera-trap-data)  
 [Camera trap ML papers](#camera-trap-ml-papers)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Papers with summaries](#papers-with-summaries)  
 &nbsp;&nbsp;&nbsp;&nbsp;[Papers I haven't read yet](#papers-i-know-exist-and-i-have-access-to-and-plan-to-read)  
@@ -31,8 +26,7 @@ Maintained by [Dan Morris](http://dmorris.net).  Disclosure of what I work on: I
 [Also see](#also-see)  
 [Places to chat about this stuff](#places-to-chat-about-this-stuff)  
 
-<!--&nbsp;&nbsp;&nbsp;&nbsp;[Papers I don't have access to](#papers-i-dont-have-access-to-but-would-read-if-i-did)  
-&nbsp;&nbsp;&nbsp;&nbsp;[Papers that are redundant citations](#papers-that-are-more-or-less-pre-publication-versions-of-another-paper-that-is-already-included)  -->
+Some things that used to be on this list but no longer appear to exist have been moved to an [archive page](archive.md).
 
 ## Camera trap systems using ML
 
@@ -523,7 +517,6 @@ I am making a very loose effort to include last-updated dates for each of these.
 
 When possible, the first link for each line item should get you pretty close to the model weights.
 
-
 ### Last updated &ge; 2025
 
 * [Tasmanian camera-trap classifier](https://huggingface.co/bwbrook/tasmania-mewc-eva02-b) (EVA-02 classifier trained for 96 Tasmanian categories) (2026)
@@ -706,29 +699,11 @@ Web page says: "Adapted from Panthera's previous camera traps, the PoacherCam ha
 
 ## Manual labeling tools people use for camera traps
 
-I've broken this category out into "tools that look like they're being actively developed" and "tools that are less active".  This assessment is based on visiting links and searching the Web; if I've incorrectly put something in the latter category, please <a href="mailto:agentmorris+cameratrapsurvey@gmail.com">let me know</a>!
+Tools that no longer appear to exist have been moved to an [archive page](archive.md).
 
-Not repeating items that were already included in the "AI-enabled" list above.  E.g., lots of people use Timelapse without AI, but I'm not including it in both lists.
+I'm not repeating items that were already included in the "AI-enabled" list above.  E.g., lots of people use Timelapse without AI, but I'm not including it in both lists.
 
-### Review papers about labeling tools
-
-Sneaking these in before I get to the list of actual labeling tools.  These aren't necessarily <i>just</i> about labeling tools, but if they're in this section, they at least contain a good review of labeling tools.
-
-* Wearn, O., & Glover-Kapfer, P. (2017). <a href="https://www.wwf.org.uk/conservationtechnology/camera-trap.html">Camera-trapping for Conservation: a Guide to Best-practices</a>. WWF-UK: Woking, UK. ([pdf](https://www.wwf.org.uk/sites/default/files/2019-04/CameraTraps-WWF-guidelines.pdf))
-
-* Young, S., Rode-Margono, J., & Amin, R. (2018). <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.4464">Software to facilitate and streamline camera trap data management</a>: a review. Ecology and Evolution, 8(19), 9947-9957.
-
-### Tools that appear to be online or were last updated >= 2021
-
-#### eMammal (Smithsonian)
-
-> <https://emammal.si.edu/>
-
-Software package and Smithsonian-hosted storage. All labeling happens through their tool prior to upload. Data stored by Smithsonian, owned by individual data set owners, and released to collaborators upon request.
-
-I've worked with a lot of camera trap data, and I will say that because the tool enforces consistent metadata at the time of labeling, in terms of organization and matching images to labels, data coming through eMammal is an order of magnitude cleaner than anything I've worked with from any other source. eMammal metadata is provided in the Camera Trap Metadata Standard (XML variant).
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image13_580.jpg" width="500">
+### Tools that are specific to camera traps
 
 #### Carnassial (Cascades Carnivore Project)
 
@@ -736,81 +711,21 @@ I've worked with a lot of camera trap data, and I will say that because the tool
 
 Offshoot of TimeLapse2; both git pages acknowledge the divergence and refer to differing project requirements.
 
-#### SPARC'd
-
-> <https://github.com/CulverLab/sparcd>
-
-Thick-client Java-based tool. Open-source.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/sparcd_1000.jpg" width="500">
-
-#### Reconyx MapView
-
-> <https://www.reconyx.com/software/mapview>
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image20_1000.jpg" width="500">
-
-#### CameraSweet
-
-> <https://smallcats.org/camerasweet>
-
-Series of command-line tools for image organization and annotation used by the Small Wild Cat Conservation Foundation.
-
-#### Zip Classifier
-
-> <https://zip.org.nz/products-list/2022/5/zip-classifier>
-
-Thick-client Windows tool for tagging camera trap images.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/zip-classifier_1000.jpg" width="500">
-
-### Tools that appear to be less active
-
 #### CPW Photo Warehouse
 
 Thick-client (Windows) tool for image management, annotation, and spatial analysis.
 
-> <https://cpw.state.co.us/learn/Pages/ResearchMammalsSoftware.aspx>
-
-> <http://biodiversityinformatics.amnh.org/ml4conservation/animal-detection-network/species-identification-localization/>
+> <https://cpw.state.co.us/mammals-research>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image15_654.jpg" width="500">
 
-#### Vixen
-
-> <https://github.com/vixen-project/vixen>
-
-Open-source, multi-platform, thick-client (Python). As of 8/22, this appears to have been last updated in \~2019.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image18_1000.jpg" width="500">
-
-#### Aardwolf2
-
-> <https://github.com/yathin/aardwolf2>
-
-> <https://sourceforge.net/projects/aardwolf/>
-
-As of version 2, this is browser-based (but runs locally) (v1 was a thick-client app). Linux only.
-
-As of 8/22, last update appears to be \~2017.
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image16_975.jpg" width="500">
-
 #### Camera Base
 
-> <http://www.atrium-biodiversity.org/tools/camerabase/>
+> <http://www.atrium-biodiversity.org/tools/camerabase>
 
 Thick-client tool for Windows.  As of 8/22, it looks like the last update (at least to the user guide) was in 2015.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="media/image11.jpg" width="500">
-
-#### Camera Trap Manager
-
-> <https://github.com/benizar/cameratrapmanager>
-
-".NET desktop application for managing pictures taken by automatic camera traps"
-
-As of 8/22, the last update appears to have been \~2016.
 
 ### Non-camera-trap-specific labeling tools that people use for camera trap data
 
@@ -818,7 +733,7 @@ As of 8/22, the last update appears to have been \~2016.
 * [Exif Pro](http://www.exifpro.com)
 * [digikam](https://www.digikam.org) ([code](https://github.com/KDE/digikam))
 
-## Post-hoc analysis tools people use for camera trap data
+## Spatial analysis tools people use for camera trap data
 
 * [camtrapR](https://cran.r-project.org/web/packages/camtrapR/index.html)
 * [Presence](https://www.mbr-pwrc.usgs.gov/software/doc/presence/presence.html)
